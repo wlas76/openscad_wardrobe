@@ -17,7 +17,7 @@ rod_room_end_overhang = 220;
 // Looking from the room toward the wall, negative X is on the right.
 right_face_x = -rail_width / 2;
 left_face_x = right_face_x + jaw_gap;
-screw_seat_x = left_face_x + left_jaw_width;
+screw_seat_x = right_face_x - right_jaw_width;
 rod_start_y = jaw_contact_start - rod_wall_end_overhang;
 
 assert(jaw_gap >= minimum_jaw_gap() && jaw_gap <= maximum_jaw_gap(),
@@ -37,12 +37,10 @@ if (show_screws)
     for (z = [-screw_spacing / 2, screw_spacing / 2])
         color("goldenrod")
             translate([screw_seat_x, guide_center_y, z])
-                rotate([0, 0, 180])
-                    clamp_screw(phase_origin = screw_seat_x - right_face_x);
+                clamp_screw(phase_origin = left_face_x - screw_seat_x);
 
 if (show_reference) {
-    // Keep the 100 mm rail visible as a reference even at a smaller opening.
-    %color(jaw_gap >= rail_width ? "slategray" : "tomato")
+    %color("slategray")
         translate([-rail_width / 2, 0, -rail_height / 2])
             cube([rail_width, rail_depth, rail_height]);
 

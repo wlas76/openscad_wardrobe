@@ -9,16 +9,16 @@ A horizontal wardrobe rod runs perpendicular to the wall. The two-piece clamp gr
 | File | Function |
 | --- | --- |
 | [assembly.scad](assembly.scad) | Adjustable clamp assembly with two jaws, two hand screws and optional rail and rod references. |
-| [left_jaw.scad](left_jaw.scad) | Sliding left jaw with upper and lower dovetail rails and two clearance bores. |
-| [right_jaw.scad](right_jaw.scad) | Right jaw with matching grooves, an open guide side, two through threads and the rod bore. |
-| [clamp_screw.scad](clamp_screw.scad) | Single-start coarse-thread screw with a scalloped hand grip. |
+| [left_jaw.scad](left_jaw.scad) | Sliding left jaw with upper and lower dovetail rails, smooth passages in the tongue and two through threads in the jaw wall. |
+| [right_jaw.scad](right_jaw.scad) | Right jaw with matching grooves, an open guide side, two smooth through bores and the rod bore. |
+| [clamp_screw.scad](clamp_screw.scad) | Screw installed from the right, with a scalloped hand grip, a smooth cylindrical shank and a coarse-threaded end. |
 | [clamp_geometry.scad](clamp_geometry.scad) | Shared dimensions, guide profiles and thread geometry. |
 
-The [separate jaw sketches](clamp-jaws-draft.svg) show the concept in three views per jaw. The earlier [one-piece clamp](rail_clamp.scad) and [corner guide](corner_guide.scad) are standalone concepts.
+The [separate jaw sketches](clamp-jaws-draft.svg) document an earlier guide concept. The [one-piece clamp](rail_clamp.scad) and [corner guide](corner_guide.scad) are standalone concepts.
 
 ## Assembly settings
 
-Open `assembly.scad` and set `jaw_gap` to the clear distance between the rail contact faces. The right jaw stays fixed while the left jaw and both screw heads follow the setting. The default opening is 100 mm. The draft geometry allows 85–130 mm. The travel limits are calculated from the socket depth and minimum guide engagement. An opening below 100 mm cannot fit over the reference rail. Use `show_reference` to hide the rail and rod and `show_screws` to inspect the guide.
+Open `assembly.scad` and set `jaw_gap` to the clear distance between the rail contact faces. The right jaw and both screw heads stay seated while the left jaw moves. The opening ranges from 100 to 130 mm. At 100 mm the green guide stops 10 mm short of the left jaw shoulder. Each screw has a 150 mm smooth shank covering the full span of the green jaw and a 75 mm coarse-threaded end that engages the left jaw. Use `show_reference` to hide the rail and rod and `show_screws` to inspect the guide.
 
 The reference rail measures 100 × 300 mm and the rod is Ø20 mm. The other dimensions are fit-prototype values in `clamp_geometry.scad`. This includes the Ø24 mm major thread diameter, 8 mm pitch, 36 mm screw spacing, Ø20.6 mm rod bore and 0.45 mm guide clearance per modeled side.
 

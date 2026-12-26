@@ -13,9 +13,8 @@ module clamp_screw(phase_origin = 0) {
                                 translate([screw_head_diameter / 2, 0, -eps])
                                     cylinder(h = screw_head_length + 3 * eps, r = screw_grip_radius);
                     }
-            if (screw_plain_length > 0)
-                rotate([0, 90, 0])
-                    cylinder(h = screw_plain_length + eps, d = screw_root_diameter);
+            rotate([0, 90, 0])
+                cylinder(h = screw_plain_length + eps, d = screw_major_diameter);
             coarse_thread(screw_plain_length, screw_length - screw_plain_length,
                           phase_origin = phase_origin);
         }

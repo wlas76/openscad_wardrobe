@@ -30,11 +30,10 @@ module right_jaw() {
                              d = clamp_rod_diameter + clamp_rod_clearance);
 
             for (z = [-screw_spacing / 2, screw_spacing / 2])
-                translate([0, guide_center_y, z])
-                    // A second reflection keeps the mating screw thread right-handed.
-                    mirror([0, 1, 0])
-                        coarse_thread(socket_floor - eps, right_jaw_width - socket_floor + 2 * eps,
-                                      clearance = thread_clearance);
+                translate([socket_mouth - eps, guide_center_y, z])
+                    rotate([0, 90, 0])
+                        cylinder(h = right_jaw_width - socket_mouth + 2 * eps,
+                                 d = screw_major_diameter + screw_passage_clearance);
         }
 }
 
