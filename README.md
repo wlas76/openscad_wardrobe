@@ -8,6 +8,7 @@ A horizontal wardrobe rod passes through a clamp on a vertical rectangular alumi
 
 | File | Function |
 | --- | --- |
+| [assembly.scad](assembly.scad) | Assembly preview showing both supports, the rail and the rod. Set the support spacing and rod overhang here. |
 | [rail_clamp.scad](rail_clamp.scad) | Rear-open pocket fits over the rail. Two M4 screws in heat-set inserts press the rail against the opposite jaw. The rod passes through the body in front of the rail. |
 | [corner_guide.scad](corner_guide.scad) | Two recessed screw holes attach the mounting leg to the cabinet. The rod passes through the perpendicular guide leg. |
 | [common.scad](common.scad) | Shared rod dimensions and the self-supporting hole profile. |

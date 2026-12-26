@@ -15,6 +15,9 @@ head_depth = 3;
 guide_axis = rod_offset + axis_adjustment;
 eps = 0.02;
 
+function guide_mount_y() = -axis_adjustment;
+function guide_width_along_rod() = guide_thickness;
+
 assert(guide_thickness >= minimum_wall && minimum_wall > 0);
 assert(guide_axis - rod_bore / 2 >= mount_thickness + minimum_wall);
 assert(guide_height / 2 - rod_bore / 2 >= minimum_wall);

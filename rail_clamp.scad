@@ -21,6 +21,8 @@ body_width = pocket_width + 2 * jaw_width;
 body_depth = rod_offset + rod_bore / 2 + front_wall;
 eps = 0.02;
 
+function clamp_width() = body_width;
+
 assert(rail_width > 0 && rail_depth > 0 && pocket_clearance >= 0);
 assert(rod_offset - rod_bore / 2 >= pocket_depth + minimum_wall);
 assert(body_height / 2 >= roof_height(rod_bore) + minimum_wall);
@@ -54,6 +56,11 @@ module rail_clamp() {
             x_bore(body_width / 2 - insert_depth, rail_depth / 2, z, insert_bore, insert_depth + eps);
         }
     }
+}
+
+module reference_rail(height) {
+    translate([-pocket_width / 2, 0, -height / 2])
+        cube([rail_width, rail_depth, height]);
 }
 
 rail_clamp();
