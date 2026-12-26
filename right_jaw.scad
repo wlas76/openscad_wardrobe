@@ -1,8 +1,8 @@
 include <clamp_geometry.scad>
 
-// The rail contact face is X = 0. The receiver opens toward negative X.
+// The rail contact face is X = 0. Jaw sides are named from the room.
 module right_jaw() {
-    check_clamp_dimensions()
+    check_clamp_dimensions() mirror([1, 0, 0])
         difference() {
             union() {
                 translate([0, jaw_contact_start, -jaw_height / 2])
@@ -31,8 +31,10 @@ module right_jaw() {
 
             for (z = [-screw_spacing / 2, screw_spacing / 2])
                 translate([0, guide_center_y, z])
-                    coarse_thread(socket_floor - eps, right_jaw_width - socket_floor + 2 * eps,
-                                  clearance = thread_clearance);
+                    // A second reflection keeps the mating screw thread right-handed.
+                    mirror([0, 1, 0])
+                        coarse_thread(socket_floor - eps, right_jaw_width - socket_floor + 2 * eps,
+                                      clearance = thread_clearance);
         }
 }
 

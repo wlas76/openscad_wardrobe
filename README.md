@@ -1,6 +1,6 @@
 # Wardrobe rod supports
 
-A horizontal wardrobe rod runs perpendicular to the wall. The two-piece clamp grips a vertical rectangular aluminum rail and carries the rod beside it. The cabinet bracket at the other end is shown in the layout sketch.
+A horizontal wardrobe rod runs perpendicular to the wall. The two-piece clamp grips a vertical rectangular aluminum rail and carries the rod on its right when viewed from the room toward the wall. The cabinet bracket at the other end is shown in the layout sketch.
 
 ![Top and front views of the wardrobe rod supports](layout.svg)
 

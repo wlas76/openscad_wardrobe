@@ -14,9 +14,10 @@ rod_wall_end_overhang = 15;
 rod_room_end_overhang = 220;
 
 /* [Hidden] */
-right_face_x = rail_width / 2;
-left_face_x = right_face_x - jaw_gap;
-screw_seat_x = left_face_x - left_jaw_width;
+// Looking from the room toward the wall, negative X is on the right.
+right_face_x = -rail_width / 2;
+left_face_x = right_face_x + jaw_gap;
+screw_seat_x = left_face_x + left_jaw_width;
 rod_start_y = jaw_contact_start - rod_wall_end_overhang;
 
 assert(jaw_gap >= minimum_jaw_gap() && jaw_gap <= maximum_jaw_gap(),
@@ -36,7 +37,8 @@ if (show_screws)
     for (z = [-screw_spacing / 2, screw_spacing / 2])
         color("goldenrod")
             translate([screw_seat_x, guide_center_y, z])
-                clamp_screw(phase_origin = right_face_x - screw_seat_x);
+                rotate([0, 0, 180])
+                    clamp_screw(phase_origin = screw_seat_x - right_face_x);
 
 if (show_reference) {
     // Keep the 100 mm rail visible as a reference even at a smaller opening.
@@ -45,7 +47,7 @@ if (show_reference) {
             cube([rail_width, rail_depth, rail_height]);
 
     %color("lightgray")
-        translate([right_face_x + rod_axis_x, rod_start_y, rod_axis_z])
+        translate([right_face_x - rod_axis_x, rod_start_y, rod_axis_z])
             rotate([-90, 0, 0])
                 cylinder(h = rod_housing_end + rod_room_end_overhang - rod_start_y,
                          d = clamp_rod_diameter);

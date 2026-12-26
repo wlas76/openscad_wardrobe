@@ -1,8 +1,8 @@
 include <clamp_geometry.scad>
 
-// The rail contact face is X = 0. The tongue projects toward positive X.
+// The rail contact face is X = 0. Jaw sides are named from the room.
 module left_jaw() {
-    check_clamp_dimensions()
+    check_clamp_dimensions() mirror([1, 0, 0])
         difference() {
             union() {
                 translate([-left_jaw_width, jaw_contact_start, -jaw_height / 2])
