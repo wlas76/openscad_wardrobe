@@ -34,7 +34,7 @@ thread_clearance = 0.45;
 screw_head_diameter = 34;
 screw_head_length = 18;
 screw_grip_radius = 3.5;
-screw_plain_length = right_jaw_width - socket_mouth;
+screw_plain_length = right_jaw_width - socket_floor;
 screw_length = 225;
 
 rod_axis_x = 25;  // Relative to the right jaw clamping face
@@ -72,7 +72,7 @@ module check_clamp_dimensions() {
            && screw_head_diameter - 2 * screw_grip_radius
               > screw_major_diameter + screw_passage_clearance);
     assert(screw_plain_length > 0 && screw_plain_length < screw_length
-           && screw_plain_length <= right_jaw_width + minimum_jaw_gap());
+           && screw_plain_length <= right_jaw_width + minimum_jaw_gap() - tongue_length);
     assert(clamp_rod_clearance >= 0
            && rod_housing_diameter > clamp_rod_diameter + clamp_rod_clearance
            && rod_housing_diameter / 2 > rod_axis_z - jaw_height / 2);

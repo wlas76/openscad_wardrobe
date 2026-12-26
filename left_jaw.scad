@@ -14,15 +14,10 @@ module left_jaw() {
                               end_scale = [0.8, 1]);
             }
 
-            for (z = [-screw_spacing / 2, screw_spacing / 2]) {
-                translate([-tongue_length - eps, guide_center_y, z])
-                    rotate([0, 90, 0])
-                        cylinder(h = tongue_length + 2 * eps,
-                                 d = screw_major_diameter + screw_passage_clearance);
+            for (z = [-screw_spacing / 2, screw_spacing / 2])
                 translate([0, guide_center_y, z])
-                    coarse_thread(-eps, left_jaw_width + 2 * eps,
+                    coarse_thread(-tongue_length - eps, tongue_length + left_jaw_width + 2 * eps,
                                   clearance = thread_clearance);
-            }
         }
 }
 

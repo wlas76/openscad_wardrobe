@@ -19,7 +19,7 @@ The original layout sketch records the cabinet arrangement. The current OpenSCAD
 | Guide | The purple left jaw has one dovetail rail above its guide arm and one below it. The green right jaw has matching upper and lower grooves. The guide spans the mating face, centers the jaws and slides parallel to the screws. Its outer side is open between the grooves. Both grooves end inside the green jaw, leaving the face around the two screw heads solid. |
 | Guide clearance at the stop | At the nominal 100 mm opening, the green guide ends 10 mm before the left jaw shoulder. |
 | Screw positions | Two thick coarse-thread screws are stacked vertically inside the guide and close together. Both are installed from the right and tightened by hand using rounded, scalloped grip heads. |
-| Screw passages and threads | The green jaw has two smooth through-bores. Each screw has a smooth cylindrical shank through the entire green jaw. The threads engage only in the purple jaw wall and pass through it. The purple guide arm provides clearance for the screws. |
+| Screw passages and threads | The green jaw has two smooth through-bores. Each screw has a smooth cylindrical shank through the solid green bore. The threads engage in the purple jaw from the tip of its guide arm through the outer wall. |
 | Rod housing | A rounded housing sits directly on top of the right jaw with a compact transition into the jaw body. The design calls for both jaws to be wider than the housing. The current left jaw is 35 mm wide and the housing is Ø36 mm, so the left jaw width is still open. |
 
 The coarse hand-screw concept was informed by the local C-clamp reference `private/c_clamp_orange_black_H2C.3mf`. The dovetail design borrows the flared rail profile and tapered entry from the DevKit adapter, arranged here as an upper and lower guide. [DevKit dovetail source](https://github.com/wlas76/openscad_devkit_adapter/blob/0c624746406342012e6a905b328d00a6eabc71eb/models/plates/stack_dovetail.scad)
@@ -29,7 +29,7 @@ The coarse hand-screw concept was informed by the local C-clamp reference `priva
 | File | Purpose |
 | --- | --- |
 | [assembly.scad](assembly.scad) | Current adjustable clamp assembly with both jaws, two screws and optional rail and rod references. |
-| [left_jaw.scad](left_jaw.scad) | Purple sliding jaw with two rails, screw clearance passages and two through threads. |
+| [left_jaw.scad](left_jaw.scad) | Purple sliding jaw with two rails and two continuous through threads. |
 | [right_jaw.scad](right_jaw.scad) | Green fixed jaw with two blind guide grooves, two smooth screw bores and the rod housing. |
 | [clamp_screw.scad](clamp_screw.scad) | Standalone coarse-thread hand screw. Use two in the assembly. |
 | [clamp_geometry.scad](clamp_geometry.scad) | Shared dimensions, guide profiles, thread geometry and travel limits. |
@@ -51,7 +51,7 @@ Set `jaw_gap` in [assembly.scad](assembly.scad) to the clear distance between th
 | Screw thread major diameter / root diameter / pitch | 24 / 18 / 8 mm |
 | Screw axes, center to center / radial thread clearance | 36 / 0.45 mm |
 | Smooth screw shaft diameter / green through-bore diameter | 24 / 25.6 mm |
-| Smooth shank length / threaded length / total shaft length | 150 / 75 / 225 mm |
+| Smooth shank length / threaded length / total shaft length | 29 / 196 / 225 mm |
 | Hand-grip head diameter × length | 34 × 18 mm |
 
 The profile and rod sizes are project inputs. The clamp, thread and clearance values are prototype dimensions. Edit them in [clamp_geometry.scad](clamp_geometry.scad) and check the matching geometry together.
