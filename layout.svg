@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1040" height="660" viewBox="0 0 1040 660" role="img" aria-labelledby="title description">
   <title id="title">Wardrobe rod between the aluminum rail and cabinet edge</title>
-  <desc id="description">Top view of the clamp, L-shaped guide and through rod. Front view of the vertical rail and cabinet mounting screws.</desc>
+  <desc id="description">Top view of the aluminum rail projecting from the wall face, the clamp, the L-shaped guide and the rod. Front view of the vertical rail and cabinet mounting screws.</desc>
   <defs>
     <pattern id="wall" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
       <rect width="8" height="8" fill="#e2e8eb"/>
@@ -31,23 +31,23 @@
 
   <rect x="34" y="68" width="972" height="311" rx="12" class="panel"/>
   <text x="56" y="103" class="heading">Top view</text>
-  <text x="56" y="124" class="small">Section at the rod centerline</text>
+  <text x="56" y="147" class="small">Section at the rod centerline</text>
 
-  <rect x="145" y="175" width="521" height="25" fill="url(#wall)" stroke="#81969f"/>
-  <text x="146" y="163" class="label">Wall</text>
-  <rect x="717" y="146" width="200" height="54" class="cabinet"/>
-  <text x="818" y="177" class="label">Cabinet</text>
-  <path d="M666 200H717" class="leader" stroke-dasharray="4 4"/>
+  <rect x="145" y="100" width="521" height="25" fill="url(#wall)" stroke="#81969f"/>
+  <text x="146" y="92" class="label">Wall</text>
+  <rect x="717" y="76" width="200" height="49" class="cabinet"/>
+  <text x="818" y="106" class="label">Cabinet</text>
+  <path d="M666 125H717" class="leader" stroke-dasharray="4 4"/>
   <rect x="250" y="125" width="37" height="87" class="rail"/>
   <path d="M238 200H250V213H287V200H299V273H238Z" class="holder"/>
-  <path d="M717 200H783V211H732V273H717Z" class="holder"/>
+  <path d="M717 125H783V136H732V273H717Z" class="holder"/>
   <rect x="222" y="221" width="523" height="38" rx="3" class="rod"/>
   <path d="M238 221H299V259H238ZM717 221H732V259H717Z" fill="#a8ded6"/>
   <path d="M238 221V259M299 221V259M717 221V259M732 221V259" stroke="#126a65" stroke-width="2"/>
   <path d="M238 221H299M238 259H299M717 221H732M717 259H732" class="hidden"/>
   <path d="M210 240H787" class="axis"/>
   <path d="M287 206H310M309 201V211" stroke="#224e56" stroke-width="2"/>
-  <path d="M756 207V191" stroke="#224e56" stroke-width="2"/>
+  <path d="M756 132V116" stroke="#224e56" stroke-width="2"/>
 
   <text x="333" y="156" class="label">Vertical aluminum rail</text>
   <path d="M326 152H312L275 167" class="leader"/>
@@ -60,7 +60,7 @@
   <text x="796" y="294" class="label">L-shaped guide</text>
   <path d="M787 289H757L727 268" class="leader"/>
   <text x="796" y="323" class="small">Cabinet mounting leg</text>
-  <path d="M787 318H780V213L765 207" class="leader"/>
+  <path d="M787 318H780V138L765 132" class="leader"/>
   <text x="56" y="354" class="small">Flush mounting faces · rod axis parallel to wall</text>
 
   <rect x="34" y="397" width="972" height="225" rx="12" class="panel"/>
