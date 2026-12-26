@@ -1,27 +1,52 @@
-include <common.scad>
-use <rail_clamp.scad>
-use <corner_guide.scad>
+include <clamp_geometry.scad>
+use <left_jaw.scad>
+use <right_jaw.scad>
+use <clamp_screw.scad>
 
-support_spacing = 450;  // Rail center to the near face of the guide
-rod_overhang = 20;      // Beyond each outer support face
-rail_height = 160;      // Visible rail segment
+/* [Clamp assembly] */
+jaw_gap = 100;  // Clear distance between the rail contact faces, in mm
+show_screws = true;
+show_reference = true;
 
-assert(support_spacing > clamp_width() / 2);
-assert(rod_overhang >= 0 && rail_height > 0);
+/* [Reference geometry] */
+rail_height = 190;
+rod_wall_end_overhang = 15;
+rod_room_end_overhang = 220;
+
+/* [Hidden] */
+right_face_x = rail_width / 2;
+left_face_x = right_face_x - jaw_gap;
+screw_seat_x = left_face_x - left_jaw_width;
+rod_start_y = jaw_contact_start - rod_wall_end_overhang;
+
+assert(jaw_gap >= minimum_jaw_gap() && jaw_gap <= maximum_jaw_gap(),
+       str("Jaw gap must be between ", minimum_jaw_gap(), " and ", maximum_jaw_gap(), " mm."));
+assert(rail_height > 0 && rod_wall_end_overhang >= 0
+       && rod_wall_end_overhang < jaw_contact_start && rod_room_end_overhang >= 0);
+
+color("mediumpurple")
+    translate([left_face_x, 0, 0])
+        left_jaw();
 
 color("lightseagreen")
-    rail_clamp();
+    translate([right_face_x, 0, 0])
+        right_jaw();
 
-color("lightseagreen")
-    translate([support_spacing, guide_mount_y(), 0])
-        corner_guide();
+if (show_screws)
+    for (z = [-screw_spacing / 2, screw_spacing / 2])
+        color("goldenrod")
+            translate([screw_seat_x, guide_center_y, z])
+                clamp_screw(phase_origin = right_face_x - screw_seat_x);
 
-rod_start = -clamp_width() / 2 - rod_overhang;
-rod_end = support_spacing + guide_width_along_rod() + rod_overhang;
-color("lightgray")
-    translate([rod_start, rod_offset, 0])
-        rotate([0, 90, 0])
-            cylinder(h = rod_end - rod_start, d = rod_diameter);
+if (show_reference) {
+    // Keep the 100 mm rail visible as a reference even at a smaller opening.
+    %color(jaw_gap >= rail_width ? "slategray" : "tomato")
+        translate([-rail_width / 2, 0, -rail_height / 2])
+            cube([rail_width, rail_depth, rail_height]);
 
-color("slategray")
-    reference_rail(rail_height);
+    %color("lightgray")
+        translate([right_face_x + rod_axis_x, rod_start_y, rod_axis_z])
+            rotate([-90, 0, 0])
+                cylinder(h = rod_housing_end + rod_room_end_overhang - rod_start_y,
+                         d = clamp_rod_diameter);
+}
