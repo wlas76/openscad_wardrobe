@@ -16,10 +16,10 @@ module right_jaw() {
             }
 
             // The outer side between the upper and lower sockets is open.
-            translate([socket_mouth - eps, guide_center_y - guide_width / 2 - guide_clearance,
+            translate([socket_mouth - eps, guide_inner_y - guide_clearance,
                        -guide_half_height - guide_clearance])
                 cube([socket_floor - socket_mouth + eps,
-                      guide_end - guide_center_y + guide_width / 2 + guide_clearance + eps,
+                      guide_end - guide_inner_y + guide_clearance + eps,
                       2 * (guide_half_height + guide_clearance)]);
             dovetail_pair(socket_mouth - eps, right_jaw_width - socket_mouth + 2 * eps,
                           clearance = guide_clearance);

@@ -11,7 +11,8 @@ jaw_contact_start = rail_depth - 85;
 guide_start = rail_depth + 4;
 guide_end = guide_start + 68;
 guide_center_y = (guide_start + guide_end) / 2;
-guide_width = 54;
+guide_inner_margin = 7;
+guide_inner_y = guide_start + guide_inner_margin;
 guide_half_height = 32;
 guide_clearance = 0.45;
 dovetail_neck = 16;
@@ -53,8 +54,9 @@ module check_clamp_dimensions() {
     assert(rail_width > 0 && rail_depth > 85 && clamp_rod_diameter > 0);
     assert(guide_clearance > 0 && dovetail_neck > 0
            && dovetail_neck + 2 * guide_clearance < dovetail_head);
-    assert(dovetail_head + 2 * guide_clearance < guide_width
-           && guide_width + 2 * guide_clearance < guide_end - guide_start);
+    assert(guide_inner_margin > guide_clearance
+           && guide_center_y - dovetail_head / 2 - guide_clearance > guide_inner_y
+           && guide_center_y + dovetail_head / 2 + guide_clearance < guide_end);
     assert(dovetail_height > 0 && dovetail_lead_in > 0 && dovetail_lead_in < tongue_length);
     assert(guide_half_height + dovetail_height + guide_clearance + 2 < jaw_height / 2);
     assert(guide_stop_clearance > 0 && socket_mouth < 0 && socket_floor > 0
