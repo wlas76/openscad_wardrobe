@@ -2,6 +2,8 @@ include <clamp_geometry.scad>
 
 // The rail contact face is X = 0. Jaw sides are named from the room.
 module right_jaw() {
+    socket_length = socket_floor - socket_mouth;
+
     check_clamp_dimensions() mirror([1, 0, 0])
         difference() {
             union() {
@@ -18,10 +20,10 @@ module right_jaw() {
             // The outer side between the upper and lower sockets is open.
             translate([socket_mouth - eps, guide_inner_y - guide_clearance,
                        -guide_half_height - guide_clearance])
-                cube([socket_floor - socket_mouth + eps,
+                cube([socket_length + eps,
                       guide_end - guide_inner_y + guide_clearance + eps,
                       2 * (guide_half_height + guide_clearance)]);
-            dovetail_pair(socket_mouth - eps, right_jaw_width - socket_mouth + 2 * eps,
+            dovetail_pair(socket_mouth - eps, socket_length + 2 * eps,
                           clearance = guide_clearance);
 
             translate([rod_axis_x, jaw_contact_start - eps, rod_axis_z])

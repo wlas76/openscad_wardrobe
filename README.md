@@ -10,7 +10,7 @@ A horizontal wardrobe rod runs perpendicular to the wall. The two-piece clamp gr
 | --- | --- |
 | [assembly.scad](assembly.scad) | Adjustable clamp assembly with two jaws, two hand screws and optional rail and rod references. |
 | [left_jaw.scad](left_jaw.scad) | Sliding left jaw with upper and lower dovetail rails, smooth passages in the tongue and two through threads in the jaw wall. |
-| [right_jaw.scad](right_jaw.scad) | Right jaw with matching grooves, an open guide side, two smooth through bores and the rod bore. |
+| [right_jaw.scad](right_jaw.scad) | Right jaw with blind dovetail grooves, an open guide side, two smooth through bores and the rod bore. |
 | [clamp_screw.scad](clamp_screw.scad) | Screw installed from the right, with a scalloped hand grip, a smooth cylindrical shank and a coarse-threaded end. |
 | [clamp_geometry.scad](clamp_geometry.scad) | Shared dimensions, guide profiles and thread geometry. |
 
