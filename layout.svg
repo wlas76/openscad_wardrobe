@@ -31,14 +31,14 @@
 
   <rect x="34" y="68" width="972" height="311" rx="12" class="panel"/>
   <text x="56" y="103" class="heading">Top view</text>
-  <text x="56" y="124" class="small">Section through the rod centerline</text>
+  <text x="56" y="124" class="small">Section at the rod centerline</text>
 
   <rect x="145" y="175" width="521" height="25" fill="url(#wall)" stroke="#81969f"/>
   <text x="146" y="163" class="label">Wall</text>
   <rect x="717" y="146" width="200" height="54" class="cabinet"/>
   <text x="818" y="177" class="label">Cabinet</text>
   <path d="M666 200H717" class="leader" stroke-dasharray="4 4"/>
-  <path d="M250 200H287V212H250Z" class="rail"/>
+  <rect x="250" y="125" width="37" height="87" class="rail"/>
   <path d="M238 200H250V213H287V200H299V273H238Z" class="holder"/>
   <path d="M717 200H783V211H732V273H717Z" class="holder"/>
   <rect x="222" y="221" width="523" height="38" rx="3" class="rod"/>
@@ -50,7 +50,7 @@
   <path d="M756 207V191" stroke="#224e56" stroke-width="2"/>
 
   <text x="333" y="156" class="label">Vertical aluminum rail</text>
-  <path d="M326 152H312L269 205" class="leader"/>
+  <path d="M326 152H312L275 167" class="leader"/>
   <text x="333" y="301" class="label">Side clamping screws</text>
   <path d="M325 295H319V206H312" class="leader"/>
   <text x="146" y="310" class="label">Clamp</text>
