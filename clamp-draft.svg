@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1160" height="554" viewBox="0 0 1160 554" role="img" aria-labelledby="title description">
   <title id="title">Rail clamp concept in three views</title>
-  <desc id="description">Three views of two solid L-shaped jaws with a telescoping guide that spans the full mating face. Both stacked coarse screws run inside the guide and engage through threads in the green jaw.</desc>
+  <desc id="description">Three views of two solid L-shaped jaws with a flared dovetail and a matching socket. The guide slides along the axes of both coarse screws. A local section in the right-side view shows the interlocking profile around the screws.</desc>
   <defs>
     <pattern id="wall" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
       <rect width="8" height="8" fill="#e2e8eb"/>
@@ -72,7 +72,7 @@
     <path d="M227 233V243L221 251" class="leader"/>
     <text x="22" y="160" class="label">Aluminum rail</text>
     <path d="M111 156H120" class="leader"/>
-    <text x="89" y="404" class="label">Guide spans the full depth of the joint</text>
+    <text x="89" y="404" class="label">Dovetail slides along the screw axes</text>
     <path d="M155 389V384" class="leader"/>
   </g>
 
@@ -85,25 +85,25 @@
     <path d="M72 164H184V282H72Z" class="sliding-jaw"/>
     <path d="M143 164H202.55A18 18 0 1 1 227.45 164H237V282H143Z" class="clamp"/>
     <path d="M143 169H184V277H143" class="guide-slot"/>
-    <use href="#clamp-screw" transform="translate(0 181)"/>
-    <use href="#clamp-screw" transform="translate(0 265)"/>
-    <path d="M237 171V191M237 255V275" class="hidden"/>
+    <use href="#clamp-screw" transform="translate(0 193)"/>
+    <use href="#clamp-screw" transform="translate(0 253)"/>
+    <path d="M237 181V205M237 241V265" class="hidden"/>
     <circle cx="215" cy="151" r="7.5" class="bore"/>
     <circle cx="215" cy="151" r="6.5" class="rod"/>
     <path d="M202 151H228M215 138V164" class="axis"/>
 
     <text x="18" y="129" class="label">Rounded</text>
     <text x="18" y="146" class="label">grip heads</text>
-    <path d="M49 151V162" class="leader"/>
+    <path d="M49 151V175" class="leader"/>
     <text x="260" y="130" class="label">Rod Ø 20 mm</text>
     <path d="M254 126H239L221 147" class="leader"/>
-    <text x="243" y="211" class="label">Full-height</text>
+    <text x="243" y="211" class="label">Dovetail</text>
     <text x="243" y="228" class="label">sliding guide</text>
     <path d="M240 217H186" class="leader"/>
     <text x="18" y="333" class="label">Screws in guide</text>
-    <path d="M83 319V288L94 269" class="leader"/>
+    <path d="M83 319V288L94 261" class="leader"/>
     <text x="196" y="333" class="label">Through threads</text>
-    <path d="M237 319V280" class="leader"/>
+    <path d="M237 319V268" class="leader"/>
     <text x="100" y="383" class="label">Solid L-shaped jaws</text>
   </g>
 
@@ -119,11 +119,11 @@
     <rect x="294" y="164" width="48" height="118" class="guide-face"/>
     <rect x="223" y="133" width="87" height="31" class="clamp"/>
     <path d="M223 143.5H310M223 158.5H310M291 133V282" class="hidden"/>
-    <path d="M299 169H337V277H299Z" class="guide-slot"/>
-    <circle cx="318" cy="181" r="12" class="thread"/>
-    <circle cx="318" cy="265" r="12" class="thread"/>
-    <circle cx="318" cy="181" r="8" class="screw"/>
-    <circle cx="318" cy="265" r="8" class="screw"/>
+    <path d="M294 185H303L335 167V279L303 261H294Z" class="sliding-jaw"/>
+    <circle cx="318" cy="193" r="12" class="thread"/>
+    <circle cx="318" cy="253" r="12" class="thread"/>
+    <circle cx="318" cy="193" r="8" class="screw"/>
+    <circle cx="318" cy="253" r="8" class="screw"/>
     <path d="M207 151H349" class="axis"/>
 
     <text x="25" y="148" class="label">Wall</text>
@@ -131,8 +131,9 @@
     <text x="142" y="285" class="label">Aluminum rail</text>
     <text x="101" y="92" class="label">Short rod overhang</text>
     <path d="M215 97V141" class="leader"/>
-    <text x="104" y="361" class="label">Both screws inside the guide</text>
-    <path d="M294 356H318V280" class="leader"/>
+    <text x="88" y="344" class="label">Local section through guide</text>
+    <text x="88" y="365" class="note">Flared tongue in matching socket</text>
+    <path d="M278 339H329V278" class="leader"/>
   </g>
 
   <text x="24" y="525" class="note">Rail and rod shown in proportion. Clamp geometry is schematic.</text>
