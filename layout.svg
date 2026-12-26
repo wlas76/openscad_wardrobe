@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1040" height="660" viewBox="0 0 1040 660" role="img" aria-labelledby="title description">
   <title id="title">Wardrobe rod between the aluminum rail and cabinet edge</title>
-  <desc id="description">Top view of the aluminum rail projecting from the wall face, the clamp, the L-shaped guide and the rod. Front view of the vertical rail and cabinet mounting screws.</desc>
+  <desc id="description">The rod runs at right angles to the wall, just to the right of the vertical aluminum rail. It reaches the wall face through the clamp and passes through an L-shaped guide at the cabinet edge.</desc>
   <defs>
     <pattern id="wall" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
       <rect width="8" height="8" fill="#e2e8eb"/>
@@ -23,7 +23,6 @@
       .axis { stroke: #435d69; stroke-width: 1; stroke-dasharray: 9 4 2 4; }
       .hidden { stroke: #397c77; stroke-width: 1.2; stroke-dasharray: 5 4; }
       .leader { fill: none; stroke: #546870; stroke-width: 1.2; }
-      .screw { fill: #fff; stroke: #224e56; stroke-width: 1.5; }
     </style>
   </defs>
   <rect width="1040" height="660" fill="#f3f7f8"/>
@@ -31,58 +30,49 @@
 
   <rect x="34" y="68" width="972" height="311" rx="12" class="panel"/>
   <text x="56" y="103" class="heading">Top view</text>
-  <text x="56" y="147" class="small">Section at the rod centerline</text>
+  <text x="56" y="125" class="small">Section at the rod centerline</text>
 
-  <rect x="145" y="100" width="521" height="25" fill="url(#wall)" stroke="#81969f"/>
-  <text x="146" y="92" class="label">Wall</text>
-  <rect x="717" y="76" width="200" height="49" class="cabinet"/>
-  <text x="818" y="106" class="label">Cabinet</text>
-  <path d="M666 125H717" class="leader" stroke-dasharray="4 4"/>
-  <rect x="250" y="125" width="37" height="87" class="rail"/>
-  <path d="M238 200H250V213H287V200H299V273H238Z" class="holder"/>
-  <path d="M717 125H783V136H732V273H717Z" class="holder"/>
-  <rect x="222" y="221" width="523" height="38" rx="3" class="rod"/>
-  <path d="M238 221H299V259H238ZM717 221H732V259H717Z" fill="#a8ded6"/>
-  <path d="M238 221V259M299 221V259M717 221V259M732 221V259" stroke="#126a65" stroke-width="2"/>
-  <path d="M238 221H299M238 259H299M717 221H732M717 259H732" class="hidden"/>
-  <path d="M210 240H787" class="axis"/>
-  <path d="M287 206H310M309 201V211" stroke="#224e56" stroke-width="2"/>
-  <path d="M756 132V116" stroke="#224e56" stroke-width="2"/>
+  <rect x="265" y="118" width="560" height="25" fill="url(#wall)" stroke="#81969f"/>
+  <text x="778" y="108" class="label">Wall</text>
+  <rect x="384" y="143" width="41" height="87" class="rail"/>
+  <rect x="435" y="143" width="34" height="190" class="rod"/>
+  <path d="M371 180H384V231H425V180H484V240H371Z" class="holder"/>
+  <rect x="506" y="270" width="259" height="75" class="cabinet"/>
+  <path d="M421 286H506V340H494V301H421Z" class="holder"/>
+  <path d="M435 180V240M469 180V240M435 286V301M469 286V301" class="hidden"/>
+  <path d="M452 138V342" class="axis"/>
+  <path d="M359 211H384M359 205V217M500 320H515" stroke="#224e56" stroke-width="2"/>
 
-  <text x="333" y="156" class="label">Vertical aluminum rail</text>
-  <path d="M326 152H312L275 167" class="leader"/>
-  <text x="333" y="301" class="label">Side clamping screws</text>
-  <path d="M325 295H319V206H312" class="leader"/>
-  <text x="146" y="310" class="label">Clamp</text>
-  <path d="M196 306H220L249 270" class="leader"/>
-  <path d="M618 266V226" class="leader" marker-end="url(#arrow)"/>
-  <text x="566" y="284" class="label">Rod</text>
-  <text x="796" y="294" class="label">L-shaped guide</text>
-  <path d="M787 289H757L727 268" class="leader"/>
-  <text x="796" y="323" class="small">Cabinet mounting leg</text>
-  <path d="M787 318H780V138L765 132" class="leader"/>
-  <text x="56" y="354" class="small">Flush mounting faces · rod axis parallel to wall</text>
+  <text x="125" y="171" class="label">Vertical aluminum rail</text>
+  <path d="M288 166H346L391 154" class="leader"/>
+  <text x="125" y="215" class="label">Side clamping screws</text>
+  <path d="M288 211H354" class="leader"/>
+  <text x="125" y="263" class="label">Clamp</text>
+  <path d="M178 258H339L380 236" class="leader"/>
+  <text x="552" y="170" class="label">Rod reaches the wall</text>
+  <path d="M545 165H508L457 145" class="leader" marker-end="url(#arrow)"/>
+  <text x="552" y="228" class="label">Rod perpendicular to wall</text>
+  <path d="M545 223H516L467 255" class="leader"/>
+  <text x="217" y="307" class="label">L-shaped guide</text>
+  <path d="M332 302H381L425 294" class="leader"/>
+  <text x="620" y="310" class="label">Cabinet</text>
 
   <rect x="34" y="397" width="972" height="225" rx="12" class="panel"/>
   <text x="56" y="432" class="heading">Front view</text>
-  <rect x="717" y="438" width="200" height="157" class="cabinet"/>
-  <path d="M717 438H917" stroke="#9d7d52" stroke-width="2"/>
-  <rect x="250" y="436" width="37" height="160" class="rail"/>
-  <rect x="717" y="484" width="66" height="66" rx="2" class="holder"/>
-  <rect x="222" y="498" width="523" height="38" rx="3" class="rod"/>
-  <rect x="238" y="484" width="61" height="66" rx="2" class="holder"/>
-  <path d="M718 486H732V548H718Z" fill="#a8ded6"/>
-  <path d="M732 484V550" stroke="#126a65" stroke-width="1.5"/>
-  <path d="M238 498H299M238 536H299M717 498H732M717 536H732" class="hidden"/>
-  <path d="M210 517H787" class="axis"/>
-  <circle cx="756" cy="496" r="4.5" class="screw"/>
-  <circle cx="756" cy="538" r="4.5" class="screw"/>
-  <path d="M754 496H758M754 538H758" stroke="#224e56" stroke-width="1.1"/>
-  <text x="146" y="577" class="label">Aluminum rail</text>
-  <path d="M246 572H248" class="leader"/>
-  <text x="459" y="482" class="label">Shared rod axis</text>
-  <path d="M551 487V516" class="leader"/>
-  <text x="808" y="576" class="label">Cabinet edge</text>
-  <path d="M800 571H719" class="leader"/>
+  <text x="56" y="454" class="small">Looking toward the wall</text>
+  <rect x="506" y="438" width="259" height="157" class="cabinet"/>
+  <rect x="384" y="436" width="41" height="160" class="rail"/>
+  <rect x="371" y="484" width="113" height="66" class="holder"/>
+  <path d="M384 484V550M425 484V550" class="hidden"/>
+  <rect x="421" y="484" width="85" height="66" class="holder"/>
+  <path d="M494 484V550" stroke="#126a65" stroke-width="1.5"/>
+  <circle cx="452" cy="517" r="17" class="rod"/>
+  <path d="M441 517H463M452 506V528" class="axis"/>
+  <text x="217" y="577" class="label">Aluminum rail</text>
+  <path d="M322 572H382" class="leader"/>
+  <text x="518" y="577" class="label">Rod seen end-on</text>
+  <path d="M510 572H486L460 533" class="leader"/>
+  <text x="794" y="487" class="label">Cabinet edge</text>
+  <path d="M786 482H552L507 464" class="leader"/>
   <text x="34" y="648" class="small">Schematic · not to scale</text>
 </svg>
