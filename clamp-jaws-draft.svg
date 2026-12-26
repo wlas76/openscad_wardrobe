@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1160" height="795" viewBox="0 0 1160 795" role="img" aria-labelledby="title description">
   <title id="title">Separate clamp jaw concepts</title>
-  <desc id="description">Three separate views of each L-shaped jaw. The purple jaw has a flared guide tongue and two clearance bores. The green jaw has a matching socket, two through threads and a rounded rod housing.</desc>
+  <desc id="description">Three separate views of each L-shaped jaw. The purple jaw carries two parallel dovetail rails with tapered entry ends. The green jaw has two matching through grooves. Two stacked screw bores run below and parallel to the rails.</desc>
   <defs>
     <style>
       text { font-family: system-ui, sans-serif; fill: #18323c; }
@@ -23,16 +23,18 @@
   <rect width="1160" height="795" fill="#f3f7f8"/>
   <text x="24" y="46" class="title">Separate clamp jaws</text>
 
-  <text x="24" y="88" class="part-title">Left jaw · guide tongue and screw clearance bores</text>
+  <text x="24" y="88" class="part-title">Left jaw · twin dovetail rails and screw clearance bores</text>
 
   <g transform="translate(24 103)">
     <rect width="352" height="296" rx="10" class="panel"/>
     <text x="18" y="28" class="view-title">Top view</text>
     <text x="18" y="51" class="note">Wall side at top</text>
     <path d="M70 82H125V184H280V242H70Z" class="left"/>
+    <path d="M125 189H270L280 191V203L270 205H125Z" class="left-back"/>
+    <path d="M125 221H270L280 223V235L270 237H125Z" class="left-back"/>
     <path d="M70 205H280M70 221H280" class="hidden"/>
-    <text x="143" y="169" class="label">Guide arm</text>
-    <path d="M175 173V182" class="leader"/>
+    <text x="172" y="169" class="label">Tapered rail entries</text>
+    <path d="M261 174L275 187" class="leader"/>
     <text x="143" y="107" class="label">Rail contact face</text>
     <path d="M138 102H128" class="leader"/>
     <text x="124" y="275" class="note">Both screw bores overlap in this view.</text>
@@ -41,7 +43,8 @@
   <g transform="translate(404 103)">
     <rect width="352" height="296" rx="10" class="panel"/>
     <text x="18" y="28" class="view-title">Front view</text>
-    <path d="M70 92H125V102H280V232H125V242H70Z" class="left"/>
+    <path d="M70 92H125V107H280V232H125V242H70Z" class="left"/>
+    <path d="M125 117H280" class="leader"/>
     <path d="M70 120H280M70 136H280M70 197H280M70 213H280" class="hidden"/>
     <text x="124" y="272" class="label">Two stacked clearance bores</text>
     <path d="M117 267H101V217" class="leader"/>
@@ -52,27 +55,27 @@
     <text x="18" y="28" class="view-title">Guide end view</text>
     <text x="18" y="51" class="note">Looking into the mating end from the right</text>
     <rect x="68" y="92" width="160" height="150" class="left-back"/>
-    <path d="M179 102H219L223 232H175Z" class="left"/>
+    <path d="M171 117H178L175 107H191L188 117H210L207 107H223L220 117H227V232H171Z" class="left"/>
     <circle cx="199" cy="128" r="8" class="opening"/>
     <circle cx="199" cy="205" r="8" class="opening"/>
-    <text x="238" y="216" class="label">Flared tongue</text>
-    <path d="M235 211H225" class="leader"/>
+    <text x="236" y="108" class="label">Dovetail rails</text>
+    <path d="M231 106H225" class="leader"/>
     <text x="68" y="268" class="note">Wall side</text>
   </g>
 
-  <text x="24" y="440" class="part-title">Right jaw · guide socket, through threads and rod housing</text>
+  <text x="24" y="440" class="part-title">Right jaw · matching dovetail grooves, through threads and rod housing</text>
 
   <g transform="translate(24 455)">
     <rect width="352" height="296" rx="10" class="panel"/>
     <text x="18" y="28" class="view-title">Top view</text>
     <text x="18" y="51" class="note">Wall side at top</text>
-    <path d="M230 82H285V242H91V184H230Z" class="right"/>
+    <path d="M230 82H285V247H91V184H230Z" class="right"/>
     <rect x="239" y="82" width="36" height="98" class="right"/>
-    <path d="M249.5 82V180M264.5 82V180M91 188H205V238H91" class="hidden"/>
+    <path d="M249.5 82V180M264.5 82V180M91 188H285M91 206H285M91 220H285M91 238H285" class="hidden"/>
     <path d="M205 203H285M205 223H285" class="thread"/>
     <text x="103" y="105" class="label">Rail contact face</text>
     <path d="M217 100H227" class="leader"/>
-    <text x="104" y="272" class="label">Socket opens toward left jaw</text>
+    <text x="104" y="272" class="label">Grooves run through both ends</text>
     <path d="M99 266H85V214H90" class="leader"/>
   </g>
 
@@ -81,7 +84,7 @@
     <text x="18" y="28" class="view-title">Front view</text>
     <path d="M91 92H244.55A18 18 0 1 1 269.45 92H285V242H91Z" class="right"/>
     <circle cx="257" cy="79" r="7.5" class="opening"/>
-    <path d="M91 101H205V233H91" class="hidden"/>
+    <path d="M91 106H285M91 117H285M91 233H205V117" class="hidden"/>
     <path d="M205 118H285M205 138H285M205 195H285M205 215H285" class="thread"/>
     <text x="140" y="67" class="label">Rod bore</text>
     <path d="M204 63H230L250 75" class="leader"/>
@@ -93,13 +96,13 @@
     <rect width="352" height="296" rx="10" class="panel"/>
     <text x="18" y="28" class="view-title">Guide end view</text>
     <text x="18" y="51" class="note">Looking into the mating end from the left</text>
-    <path d="M68 92H130V61H228V242H68Z" class="right"/>
+    <path d="M63 92H130V61H228V242H63Z" class="right"/>
     <path d="M130 71.5H228M130 86.5H228" class="hidden"/>
-    <path d="M76 101H118L122 233H72Z" class="socket"/>
+    <path d="M68 116H75L72 106H90L87 116H108L105 106H122L119 116H126V233H68Z" class="socket"/>
     <circle cx="97" cy="128" r="10" class="thread"/>
     <circle cx="97" cy="205" r="10" class="thread"/>
-    <text x="242" y="215" class="label">Guide socket</text>
-    <path d="M236 210H123" class="leader"/>
+    <text x="150" y="146" class="label">Matching grooves</text>
+    <path d="M144 140H132L118 110" class="leader"/>
     <text x="158" y="269" class="note">Wall side</text>
   </g>
 
