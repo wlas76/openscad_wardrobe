@@ -38,7 +38,7 @@
   <rect x="379" y="432" width="133" height="192" class="cabinet"/>
   <rect x="435" y="143" width="34" height="341" class="rod"/>
   <path d="M371 180H384V231H425V180H484V240H371Z" class="holder"/>
-  <rect x="425" y="432" width="81" height="52" class="holder"/>
+  <rect x="425" y="432" width="54" height="52" class="holder"/>
   <path d="M435 432H469V451H435ZM435 470H469V484H435Z" class="rod"/>
   <rect x="428" y="451" width="48" height="19" class="holder"/>
   <path d="M435 180V240M469 180V240M435 451V470M469 451V470" class="hidden"/>
@@ -56,7 +56,7 @@
   <text x="552" y="458" class="label">Guide eye</text>
   <path d="M543 453H524L478 460" class="leader"/>
   <text x="552" y="495" class="label">Angle bracket flush with cabinet edge</text>
-  <path d="M543 490H531V432H508" class="leader"/>
+  <path d="M543 490H531V432H481" class="leader"/>
   <text x="552" y="560" class="label">Cabinet perpendicular to wall</text>
   <path d="M543 555H514" class="leader"/>
 
@@ -68,8 +68,8 @@
   <rect x="371" y="484" width="113" height="66" class="holder"/>
   <path d="M384 484V550M425 484V550" class="hidden"/>
   <rect x="379" y="530" width="133" height="65" class="cabinet"/>
-  <path d="M425 530H506V541H425Z" class="holder"/>
-  <path d="M425 542V575H506V542" class="hidden" fill="none"/>
+  <path d="M425 530H479V541H425Z" class="holder"/>
+  <path d="M425 542V575H479V542" class="hidden" fill="none"/>
   <circle cx="452" cy="507" r="24" class="holder"/>
   <circle cx="452" cy="508" r="19" fill="#fff" stroke="#126a65" stroke-width="1.5"/>
   <circle cx="452" cy="510" r="17" class="rod"/>
@@ -81,7 +81,7 @@
   <text x="671" y="534" class="label">Flush with cabinet top</text>
   <path d="M663 529H514" class="leader" stroke-dasharray="4 4"/>
   <text x="671" y="582" class="label">Bracket leg on wall-facing end</text>
-  <path d="M663 577H552L504 568" class="leader"/>
+  <path d="M663 577H552L478 568" class="leader"/>
   </g>
   <text x="34" y="648" class="small">Schematic · not to scale</text>
 </svg>
