@@ -4,7 +4,7 @@ use <right_jaw.scad>
 use <clamp_screw.scad>
 
 /* [Clamp assembly] */
-jaw_gap = 100;  // Clear distance between the rail contact faces, in mm
+jaw_gap = profile_thickness;  // Clear distance between the rail contact faces, in mm
 show_screws = true;
 show_reference = true;
 
@@ -15,7 +15,7 @@ rod_room_end_overhang = 220;
 
 /* [Hidden] */
 // Looking from the room toward the wall, negative X is on the right.
-right_face_x = -rail_width / 2;
+right_face_x = -profile_thickness / 2;
 left_face_x = right_face_x + jaw_gap;
 screw_seat_x = right_face_x - right_jaw_width;
 rod_start_y = jaw_contact_start - rod_wall_end_overhang;
@@ -41,8 +41,8 @@ if (show_screws)
 
 if (show_reference) {
     %color("slategray")
-        translate([-rail_width / 2, 0, -rail_height / 2])
-            cube([rail_width, rail_depth, rail_height]);
+        translate([right_face_x, 0, -rail_height / 2])
+            cube([jaw_gap, rail_depth, rail_height]);
 
     %color("lightgray")
         translate([right_face_x - rod_axis_x, rod_start_y, rod_axis_z])

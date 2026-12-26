@@ -16,7 +16,7 @@ module left_jaw() {
 
             for (z = [-screw_spacing / 2, screw_spacing / 2])
                 translate([0, guide_center_y, z])
-                    coarse_thread(-tongue_length - eps, tongue_length + left_jaw_width + 2 * eps,
+                    coarse_thread(-tongue_length - eps, blind_thread_depth + eps,
                                   clearance = thread_clearance);
         }
 }

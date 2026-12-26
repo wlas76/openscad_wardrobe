@@ -1,5 +1,5 @@
 // Dimensions in mm. X is clamp travel, Y points away from the wall, Z is up.
-rail_width = 100;
+profile_thickness = 100;  // Nominal thickness across the clamping faces
 rail_depth = 300;
 clamp_rod_diameter = 20;
 clamp_rod_clearance = 0.6;
@@ -19,10 +19,12 @@ dovetail_neck = 16;
 dovetail_head = 26;
 dovetail_height = 10;
 dovetail_lead_in = 6;
-tongue_length = 115;
-guide_stop_clearance = 10;
-socket_mouth = guide_stop_clearance - rail_width;
+jaw_gap_tolerance = 0.05;
+guide_stop_clearance = max(10, profile_thickness * jaw_gap_tolerance + 3);
+socket_mouth = guide_stop_clearance - profile_thickness;
 socket_floor = 31;
+tongue_bottom_clearance = 11;
+tongue_length = minimum_jaw_gap() + socket_floor - tongue_bottom_clearance;
 minimum_engagement = 21;
 
 screw_major_diameter = 24;
@@ -35,7 +37,11 @@ screw_head_diameter = 34;
 screw_head_length = 18;
 screw_grip_radius = 3.5;
 screw_plain_length = right_jaw_width - socket_floor;
-screw_length = 225;
+blind_wall_thickness = 5;
+blind_thread_depth = tongue_length + left_jaw_width - blind_wall_thickness;
+screw_tip_clearance = 2;
+screw_length = right_jaw_width + minimum_jaw_gap() - tongue_length
+               + blind_thread_depth - screw_tip_clearance;
 
 rod_axis_x = 25;  // Relative to the right jaw clamping face
 rod_axis_z = jaw_height / 2 + 13;
@@ -44,14 +50,11 @@ rod_housing_end = rail_depth;
 eps = 0.02;
 $fn = 72;
 
-function minimum_jaw_gap() =
-    max(tongue_length - socket_floor + 1, -socket_mouth + guide_stop_clearance);
-function maximum_jaw_gap() =
-    min(tongue_length - socket_mouth - minimum_engagement,
-        screw_length - right_jaw_width - left_jaw_width);
+function minimum_jaw_gap() = profile_thickness * (1 - jaw_gap_tolerance);
+function maximum_jaw_gap() = profile_thickness * (1 + jaw_gap_tolerance);
 
 module check_clamp_dimensions() {
-    assert(rail_width > 0 && rail_depth > 85 && clamp_rod_diameter > 0);
+    assert(profile_thickness > 0 && rail_depth > 85 && clamp_rod_diameter > 0);
     assert(guide_clearance > 0 && dovetail_neck > 0
            && dovetail_neck + 2 * guide_clearance < dovetail_head);
     assert(guide_inner_margin > guide_clearance
@@ -59,9 +62,11 @@ module check_clamp_dimensions() {
            && guide_center_y + dovetail_head / 2 + guide_clearance < guide_end);
     assert(dovetail_height > 0 && dovetail_lead_in > 0 && dovetail_lead_in < tongue_length);
     assert(guide_half_height + dovetail_height + guide_clearance + 2 < jaw_height / 2);
-    assert(guide_stop_clearance > 0 && socket_mouth < 0 && socket_floor > 0
-           && right_jaw_width > socket_floor);
-    assert(minimum_engagement > dovetail_lead_in && minimum_jaw_gap() < maximum_jaw_gap());
+    assert(socket_mouth < 0 && socket_floor > tongue_bottom_clearance
+           && tongue_bottom_clearance > 0 && right_jaw_width > socket_floor);
+    assert(minimum_jaw_gap() + socket_mouth > 0);
+    assert(minimum_engagement > dovetail_lead_in
+           && tongue_length - maximum_jaw_gap() - socket_mouth >= minimum_engagement);
     assert(screw_root_diameter > 0 && screw_major_diameter > screw_root_diameter
            && screw_pitch > 0 && thread_clearance > 0 && screw_passage_clearance > 0);
     assert(screw_spacing > screw_major_diameter + screw_passage_clearance
@@ -73,6 +78,9 @@ module check_clamp_dimensions() {
               > screw_major_diameter + screw_passage_clearance);
     assert(screw_plain_length > 0 && screw_plain_length < screw_length
            && screw_plain_length <= right_jaw_width + minimum_jaw_gap() - tongue_length);
+    assert(blind_wall_thickness > 0 && blind_wall_thickness < left_jaw_width
+           && screw_tip_clearance > 0);
+    assert(screw_length - (right_jaw_width + maximum_jaw_gap() - tongue_length) >= 2 * screw_pitch);
     assert(clamp_rod_clearance >= 0
            && rod_housing_diameter > clamp_rod_diameter + clamp_rod_clearance
            && rod_housing_diameter / 2 > rod_axis_z - jaw_height / 2);
