@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1160" height="498" viewBox="0 0 1160 498" role="img" aria-labelledby="title description">
   <title id="title">Rail clamp concept in three views</title>
-  <desc id="description">Top, front and right-side projections of a clamp that fits over the projecting end of an aluminum rail. Two screws bear on the left side of the rail. The rod passes through the right jaw and reaches the wall.</desc>
+  <desc id="description">Top, front and right-side projections of a clamp that fits over the projecting end of an aluminum rail. Two screws bear on the left side of the rail. The rod passes through a raised housing above the right jaw and reaches the wall.</desc>
   <defs>
     <pattern id="wall" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
       <rect width="8" height="8" fill="#e2e8eb"/>
@@ -36,7 +36,8 @@
     <rect x="44" y="112" width="264" height="24" class="wall"/>
     <rect x="122" y="136" width="52" height="110" class="rail"/>
     <rect x="193" y="136" width="44" height="159" class="rod"/>
-    <path d="M102 176H122V247H174V176H252V264H102Z" class="clamp"/>
+    <path d="M102 176H122V247H174V176H194V264H102Z" class="clamp"/>
+    <rect x="178" y="176" width="74" height="88" class="clamp"/>
     <path d="M191 176V264M239 176V264" class="hidden"/>
     <path d="M215 133V303" class="axis"/>
     <path d="M82 220H123" class="screw-line"/>
@@ -59,20 +60,21 @@
     <text x="18" y="57" class="note">Looking toward the wall</text>
 
     <rect x="122" y="104" width="52" height="210" class="rail"/>
-    <rect x="102" y="164" width="150" height="96" class="clamp"/>
+    <path d="M178 76H252V164H194V260H102V164H178Z" class="clamp"/>
+    <path d="M178 164H194" class="hidden"/>
     <path d="M122 164V260M174 164V260" class="hidden"/>
     <path d="M82 184H101M82 240H101" class="screw-line"/>
     <path d="M103 184H122M103 240H122" class="hidden"/>
     <rect x="79" y="178" width="5" height="12" rx="1" class="screw"/>
     <rect x="79" y="234" width="5" height="12" rx="1" class="screw"/>
-    <circle cx="215" cy="212" r="24" class="bore"/>
-    <circle cx="215" cy="212" r="22" class="rod"/>
-    <path d="M205 212H225M215 202V222" class="axis"/>
+    <circle cx="215" cy="118" r="24" class="bore"/>
+    <circle cx="215" cy="118" r="22" class="rod"/>
+    <path d="M205 118H225M215 108V128" class="axis"/>
 
     <text x="28" y="147" class="label">Two screws</text>
     <path d="M79 152V176" class="leader"/>
-    <text x="262" y="198" class="label">Rod bore</text>
-    <path d="M255 194H246L236 199" class="leader"/>
+    <text x="262" y="110" class="label">Rod bore</text>
+    <path d="M256 106H247L237 110" class="leader"/>
     <text x="190" y="306" class="label">Vertical rail</text>
     <path d="M184 302H176" class="leader"/>
   </g>
@@ -82,21 +84,22 @@
     <text x="18" y="35" class="heading">Right-side view</text>
     <text x="18" y="57" class="note">Looking across the rod toward the rail</text>
 
-    <rect x="72" y="104" width="24" height="210" class="wall"/>
+    <rect x="72" y="76" width="24" height="238" class="wall"/>
     <rect x="96" y="104" width="110" height="210" class="rail"/>
-    <rect x="96" y="190" width="159" height="44" class="rod"/>
-    <rect x="136" y="164" width="88" height="96" class="clamp"/>
-    <path d="M136 188H224M136 236H224M206 164V260" class="hidden"/>
-    <path d="M90 212H263" class="axis"/>
+    <rect x="96" y="96" width="159" height="44" class="rod"/>
+    <rect x="136" y="76" width="88" height="184" class="clamp"/>
+    <path d="M136 164H224" class="hidden"/>
+    <path d="M136 94H224M136 142H224M206 104V260" class="hidden"/>
+    <path d="M90 118H263" class="axis"/>
 
     <text x="25" y="148" class="label">Wall</text>
     <path d="M57 144H70" class="leader"/>
-    <text x="236" y="149" class="label">Aluminum rail</text>
-    <path d="M230 145H209" class="leader"/>
-    <text x="266" y="229" class="label">Rod</text>
-    <path d="M260 225H256" class="leader"/>
+    <text x="236" y="285" class="label">Aluminum rail</text>
+    <path d="M230 280H209" class="leader"/>
+    <text x="266" y="133" class="label">Rod</text>
+    <path d="M260 129H256" class="leader"/>
     <text x="108" y="344" class="label">Rod reaches the wall face</text>
-    <path d="M103 338H86V249L96 234" class="leader"/>
+    <path d="M103 338H59V162L95 140" class="leader"/>
   </g>
 
   <text x="24" y="469" class="note">Concept sketch · not to scale</text>
