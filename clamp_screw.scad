@@ -1,22 +1,17 @@
 include <clamp_geometry.scad>
 
 // Seat is at X = 0. The head lies at negative X and the shaft points into the jaw.
-module clamp_screw(phase_origin = 0) {
+module clamp_screw(phase_origin = 0, detailed_threads = true) {
     check_clamp_dimensions()
         union() {
             translate([-screw_head_length, 0, 0])
                 rotate([0, 90, 0])
-                    difference() {
-                        cylinder(h = screw_head_length + eps, d = screw_head_diameter);
-                        for (angle = [0 : 60 : 300])
-                            rotate([0, 0, angle])
-                                translate([screw_head_diameter / 2, 0, -eps])
-                                    cylinder(h = screw_head_length + 3 * eps, r = screw_grip_radius);
-                    }
+                    rounded_axial_body(screw_head_diameter, screw_head_length + eps,
+                                       rim_edge_radius, grip_depth = screw_grip_depth);
             rotate([0, 90, 0])
                 cylinder(h = screw_plain_length + eps, d = screw_major_diameter);
             coarse_thread(screw_plain_length, screw_length - screw_plain_length,
-                          phase_origin = phase_origin);
+                          phase_origin = phase_origin, detailed = detailed_threads);
         }
 }
 
