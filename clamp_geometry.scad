@@ -3,6 +3,7 @@ profile_thickness = 100;  // Nominal thickness across the clamping faces
 rail_depth = 300;
 clamp_rod_diameter = 20;
 clamp_rod_clearance = 0.6;
+clamp_rod_bore = clamp_rod_diameter + clamp_rod_clearance;
 
 jaw_height = 92;
 left_jaw_width = 35;
@@ -110,8 +111,8 @@ module check_clamp_dimensions() {
     assert(screw_length - (right_jaw_width + maximum_body_opening() - tongue_length)
            >= 2 * screw_pitch);
     assert(clamp_rod_clearance >= 0
-           && rod_housing_width > clamp_rod_diameter + clamp_rod_clearance + 2 * rim_edge_radius
-           && rod_axis_z - jaw_height / 2 > (clamp_rod_diameter + clamp_rod_clearance) / 2);
+           && rod_housing_width > clamp_rod_bore + 2 * rim_edge_radius
+           && rod_axis_z - jaw_height / 2 > clamp_rod_bore / 2);
     assert(body_edge_radius > 0 && rim_edge_radius > 0);
     assert(2 * body_edge_radius < min(left_jaw_width, right_jaw_width, jaw_height,
                                       guide_end - guide_start, -socket_mouth));
@@ -201,6 +202,31 @@ module rounded_shell(rings, center, length) {
     ]);
 
     polyhedron(points = vertices, faces = faces, convexity = 6);
+}
+
+// Shared arched rod support. The local rod axis is X = Z = 0, along +Y.
+module arched_rod_housing(length, base_z) {
+    crown_radius = rod_housing_width / 2;
+    arc_steps = $preview ? 24 : 36;
+    stations = rounded_stations(length, rim_edge_radius, $preview ? 3 : 8);
+    rings = [for (station = stations)
+        let(radius = crown_radius - station[1], bottom = base_z + station[1], z = station[0])
+        concat([[radius, bottom, z]], [
+            for (step = [0 : arc_steps])
+                let(angle = 180 * step / arc_steps)
+                [radius * cos(angle), radius * sin(angle), z]
+        ], [[-radius, bottom, z]])
+    ];
+
+    translate([0, length, 0])
+        rotate([90, 0, 0])
+            rounded_shell(rings, [0, 0], length);
+}
+
+module rod_through_bore(length) {
+    translate([0, -eps, 0])
+        rotate([-90, 0, 0])
+            cylinder(h = length + 2 * eps, d = clamp_rod_bore);
 }
 
 // Extrude a YZ profile along X.

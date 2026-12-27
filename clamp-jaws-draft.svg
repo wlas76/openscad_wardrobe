@@ -1,117 +1,122 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1160" height="795" viewBox="0 0 1160 795" role="img" aria-labelledby="title description">
-  <title id="title">Separate clamp jaw concepts</title>
-  <desc id="description">Three separate views of each L-shaped jaw. The purple jaw carries upper and lower dovetail rails. The green jaw has matching grooves with an open outer side between them. The two screw bores sit closer together at the center of the guide.</desc>
-  <defs>
-    <style>
-      text { font-family: system-ui, sans-serif; fill: #18323c; }
-      .title { font-size: 30px; font-weight: 700; }
-      .part-title { font-size: 20px; font-weight: 700; }
-      .view-title { font-size: 16px; font-weight: 700; }
-      .label { font-size: 14px; }
-      .note { font-size: 13px; fill: #45606a; }
-      .panel { fill: #fff; stroke: #dce5e8; }
-      .left { fill: #d3caed; stroke: #5a4887; stroke-width: 2; }
-      .left-back { fill: #ede8f8; stroke: #5a4887; stroke-width: 1.4; }
-      .right { fill: #a8ded6; stroke: #126a65; stroke-width: 2; }
-      .opening { fill: #fff; stroke: #395c69; stroke-width: 1.5; }
-      .socket { fill: #e6f5f2; }
-      .hidden { fill: none; stroke: #395c69; stroke-width: 1.2; stroke-dasharray: 5 4; }
-      .thread { fill: none; stroke: #93612e; stroke-width: 1.4; stroke-dasharray: 3 2; }
-      .leader { fill: none; stroke: #546870; stroke-width: 1.2; }
-    </style>
-  </defs>
-  <rect width="1160" height="795" fill="#f3f7f8"/>
-  <text x="24" y="46" class="title">Separate clamp jaws</text>
-
-  <text x="24" y="88" class="part-title">Left jaw · upper and lower dovetail rails</text>
-
-  <g transform="translate(24 103)">
-    <rect width="352" height="296" rx="10" class="panel"/>
-    <text x="18" y="28" class="view-title">Top view</text>
-    <text x="18" y="51" class="note">Wall side at top</text>
-    <path d="M70 82H125V184H280V242H70Z" class="left"/>
-    <path d="M125 205H270L280 207V219L270 221H125Z" class="left-back"/>
-    <path d="M70 213H280" class="hidden"/>
-    <text x="172" y="169" class="label">Tapered rail entries</text>
-    <path d="M261 174L275 203" class="leader"/>
-    <text x="143" y="107" class="label">Rail contact face</text>
-    <path d="M138 102H128" class="leader"/>
-    <text x="74" y="275" class="note">The upper and lower rails overlap in this view.</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="1160" height="762" viewBox="0 0 1160 762" role="img" aria-labelledby="title description">
+  <title id="title">Separate clamp jaws</title>
+  <desc id="description">Three views of each jaw showing the purple left jaw with blind threads and two dovetail rails, and the green right jaw with blind grooves, smooth screw passages, and a rod bore.</desc>
+  <style>
+    text { font-family: system-ui, sans-serif; fill: #18323c; }
+    .title { font-size: 30px; font-weight: 700; }
+    .heading { font-size: 18px; font-weight: 700; }
+    .label { font-size: 14px; }
+    .note { font-size: 13px; fill: #45606a; }
+    rect, path, circle { vector-effect: non-scaling-stroke; }
+    .background { fill: #f3f7f8; }
+    .panel { fill: #fff; stroke: #dce5e8; }
+    .wall { fill: #dce4e8; stroke: #81969f; }
+    .rail { fill: #b6c4ce; stroke: #526e7b; }
+    .cabinet { fill: #f3e7d4; stroke: #9d7d52; }
+    .left { fill: #d3caed; stroke: #675092; }
+    .right { fill: #a8ded6; stroke: #126a65; }
+    .bracket { fill: #b3d3ee; stroke: #316a97; }
+    .rod { fill: #e8eef2; stroke: #536f7c; }
+    .pad { fill: #636b72; stroke: #3a434c; }
+    .screw { fill: #f3cc89; stroke: #965e24; }
+    .bore { fill: #fff; stroke: #395c69; }
+    .line, .hidden, .thread, .axis, .leader { fill: none; stroke: #546870; }
+    .hidden { stroke-dasharray: 5 3; }
+    .thread { stroke: #965e24; stroke-dasharray: 4 2; }
+    .axis { stroke-dasharray: 9 4 2 4; }
+  </style>
+  <rect x="0" y="0" width="1160" height="762" rx="0" class="background"/>
+  <text x="24" y="43" class="title" >Separate clamp jaws</text>
+  <g transform="translate(24 90)">
+    <rect x="0" y="0" width="352" height="286" rx="12" class="panel"/>
+    <text x="18" y="30" class="heading" >Top view</text>
+    <g transform="translate(198 -255) scale(1.42)">
+      <rect x="-90" y="245" width="35" height="109" rx="2" class="left"/>
+      <path d="M-55 311H42V354H-55Z" class="left"/>
+      <path d="M-55 319H36L42 321V344L36 345H-55" class="line"/>
+    </g>
+    <text x="18" y="70" class="label" >TPU slot opens at wall end</text>
+    <path d="M189 66L121 93" class="leader"/>
+    <text x="125" y="267" class="label" >6 mm tapered dovetail entries</text>
+    <path d="M258 252V221" class="leader"/>
   </g>
-
-  <g transform="translate(404 103)">
-    <rect width="352" height="296" rx="10" class="panel"/>
-    <text x="18" y="28" class="view-title">Front view</text>
-    <path d="M70 92H125V102H280V232H125V242H70Z" class="left"/>
-    <path d="M125 117H280M125 217H280" class="leader"/>
-    <path d="M70 139H280M70 155H280M70 180H280M70 196H280" class="hidden"/>
-    <text x="124" y="272" class="label">Two stacked clearance bores</text>
-    <path d="M117 267H101V200" class="leader"/>
+  <g transform="translate(404 90)">
+    <rect x="0" y="0" width="352" height="286" rx="12" class="panel"/>
+    <text x="18" y="30" class="heading" >Front view</text>
+    <g transform="translate(196 142) scale(1.63)">
+      <rect x="-90" y="-46" width="35" height="92" rx="2" class="left"/>
+      <path d="M-55 -42H42V42H-55V32H-55V-32Z" class="left"/>
+      <path d="M-55 -32H42M-55 32H42" class="line"/>
+      <path d="M42 -30.45H-85V-5.550000000000001H42" class="thread"/>
+      <path d="M42 5.550000000000001H-85V30.45H42" class="thread"/>
+    </g>
+    <text x="28" y="253" class="label" >Two blind Ø24 mm coarse threads</text>
+    <path d="M135 236L57 181" class="leader"/>
+    <text x="28" y="273" class="note" >5 mm wall behind the blind ends</text>
   </g>
-
-  <g transform="translate(784 103)">
-    <rect width="352" height="296" rx="10" class="panel"/>
-    <text x="18" y="28" class="view-title">Guide end view</text>
-    <text x="18" y="51" class="note">Looking into the mating end from the right</text>
-    <rect x="68" y="92" width="160" height="150" class="left-back"/>
-    <path d="M171 117H194L191 102H207L204 117H227V217H204L207 232H191L194 217H171Z" class="left"/>
-    <circle cx="199" cy="147" r="8" class="opening"/>
-    <circle cx="199" cy="188" r="8" class="opening"/>
-    <text x="235" y="108" class="label">Upper rail</text>
-    <path d="M229 104H209" class="leader"/>
-    <text x="235" y="237" class="label">Lower rail</text>
-    <path d="M229 232H209" class="leader"/>
-    <text x="68" y="268" class="note">Wall side</text>
+  <g transform="translate(784 90)">
+    <rect x="0" y="0" width="352" height="286" rx="12" class="panel"/>
+    <text x="18" y="30" class="heading" >Guide end view</text>
+    <g transform="translate(62 142) scale(1.63)">
+      <rect x="0" y="-46" width="109" height="92" rx="2" class="left"/>
+      <path d="M66 -32H76L71 -42H97L92 -32H109V32H92L97 42H71L76 32H66Z" class="left"/>
+      <circle cx="84" cy="-18" r="12.45" class="bore"/>
+      <circle cx="84" cy="18" r="12.45" class="bore"/>
+    </g>
+    <text x="253" y="82" class="label" >Upper rail</text>
+    <path d="M247 78H223" class="leader"/>
+    <text x="253" y="216" class="label" >Lower rail</text>
+    <path d="M247 212H223" class="leader"/>
+    <text x="18" y="267" class="note" >Viewed from the mating end</text>
   </g>
-
-  <text x="24" y="440" class="part-title">Right jaw · matching dovetail grooves, through threads and rod housing</text>
-
-  <g transform="translate(24 455)">
-    <rect width="352" height="296" rx="10" class="panel"/>
-    <text x="18" y="28" class="view-title">Top view</text>
-    <text x="18" y="51" class="note">Wall side at top</text>
-    <path d="M230 82H285V247H205V242H91V184H230Z" class="right"/>
-    <rect x="239" y="82" width="36" height="98" class="right"/>
-    <path d="M249.5 82V180M264.5 82V180M91 204H285M91 222H285" class="hidden"/>
-    <path d="M205 213H285" class="thread"/>
-    <text x="103" y="105" class="label">Rail contact face</text>
-    <path d="M217 100H227" class="leader"/>
-    <text x="104" y="272" class="label">Grooves run through both ends</text>
-    <path d="M99 266H85V214H90" class="leader"/>
+  <g transform="translate(24 423)">
+    <rect x="0" y="0" width="352" height="286" rx="12" class="panel"/>
+    <text x="18" y="30" class="heading" >Top view</text>
+    <g transform="translate(142 -255) scale(1.42)">
+      <path d="M50 245H84Q86 245 86 247V352Q86 354 84 354H-40V304H50Z" class="right"/>
+      <rect x="50" y="245" width="36" height="55" rx="1" class="right"/>
+      <path d="M57.7 245V300M78.3 245V300M-40 319H63M-40 345H63M63 319V345" class="hidden"/>
+    </g>
+    <text x="18" y="70" class="label" >Ø20.6 mm round rod bore</text>
+    <path d="M185 66L232 94" class="leader"/>
+    <text x="18" y="274" class="label" >Blind grooves stop before the screw heads</text>
+    <path d="M231 259V226" class="leader"/>
   </g>
-
-  <g transform="translate(404 455)">
-    <rect width="352" height="296" rx="10" class="panel"/>
-    <text x="18" y="28" class="view-title">Front view</text>
-    <path d="M91 116H205V218H91Z" class="socket"/>
-    <path d="M91 92H244.55A18 18 0 1 1 269.45 92H285V242H91V218H205V116H91Z" class="right"/>
-    <circle cx="257" cy="79" r="7.5" class="opening"/>
-    <path d="M91 101H285M205 116H285M205 218H285M91 233H285" class="hidden"/>
-    <path d="M205 137H285M205 157H285M205 178H285M205 198H285" class="thread"/>
-    <text x="140" y="67" class="label">Rod bore</text>
-    <path d="M204 63H230L250 75" class="leader"/>
-    <text x="125" y="273" class="label">Threads exit the outer face</text>
-    <path d="M298 268V188H287" class="leader"/>
+  <g transform="translate(404 423)">
+    <rect x="0" y="0" width="352" height="286" rx="12" class="panel"/>
+    <text x="18" y="30" class="heading" >Front view</text>
+    <g transform="translate(132 172) scale(1.63)">
+      <rect x="50" y="-46" width="36" height="92" rx="2" class="right"/>
+      <path d="M-40 -46H52V46H-40V32.45H63V-32.45H-40Z" class="right"/>
+      <path d="M-40 -42.45H63V-32.45M-40 42.45H63V32.45" class="hidden"/>
+      <path d="M50 -44V-59a18 18 0 0 1 36 0V-44Z" class="right"/>
+      <circle cx="68" cy="-59" r="10.3" class="bore"/>
+      <path d="M63 -30.8H86M63 -5.199999999999999H86" class="hidden"/>
+      <path d="M63 5.199999999999999H86M63 30.8H86" class="hidden"/>
+    </g>
+    <text x="18" y="66" class="label" >Arched rod housing</text>
+    <path d="M159 62H215L227 69" class="leader"/>
+    <text x="18" y="268" class="note" >23 mm solid wall on the screw-head side</text>
   </g>
+  <g transform="translate(784 423)">
+    <rect x="0" y="0" width="352" height="286" rx="12" class="panel"/>
+    <text x="18" y="30" class="heading" >Guide end section</text>
+    <g transform="translate(63 164) scale(1.63)">
+      <rect x="0" y="-46" width="109" height="92" rx="2" class="right"/>
+      <rect x="0" y="-77" width="55" height="33" rx="1" class="right"/>
+      <path d="M0 -69.3H55M0 -48.7H55" class="hidden"/>
+      <path d="M65.55 -32.45H75.55L70.55 -42.45H97.45L92.45 -32.45H109V32.45H92.45L97.45 42.45H70.55L75.55 32.45H65.55Z" class="bore"/>
+      <circle cx="84" cy="-18" r="12.8" class="bore"/>
+      <circle cx="84" cy="18" r="12.8" class="bore"/>
 
-  <g transform="translate(784 455)">
-    <rect width="352" height="296" rx="10" class="panel"/>
-    <text x="18" y="28" class="view-title">Guide end view</text>
-    <text x="18" y="51" class="note">Looking into the mating end from the left</text>
-    <path d="M63 116H91L88 101H106L103 116H126V218H103L106 233H88L91 218H63Z" class="socket"/>
-    <path d="M63 92H130V61H228V242H63V218H91L88 233H106L103 218H126V116H103L106 101H88L91 116H63Z" class="right"/>
-    <path d="M130 71.5H228M130 86.5H228" class="hidden"/>
-    <circle cx="97" cy="147" r="10" class="thread"/>
-    <circle cx="97" cy="188" r="10" class="thread"/>
-    <text x="150" y="110" class="label">Upper groove</text>
-    <path d="M144 105H108" class="leader"/>
-    <text x="150" y="237" class="label">Lower groove</text>
-    <path d="M144 232H108" class="leader"/>
-    <text x="17" y="190" class="label">Open side</text>
-    <path d="M50 175V164H63" class="leader"/>
-    <text x="158" y="269" class="note">Wall side</text>
+
+    </g>
+    <text x="234" y="77" class="label" >Ø25.6 mm smooth</text>
+    <path d="M248 100L212 126" class="leader"/>
+    <text x="234" y="95" class="label" >screw passages</text>
+    <text x="18" y="268" class="note" >Section through the open side and grooves</text>
   </g>
-
-  <text x="24" y="777" class="note">Concept sketch · not to scale</text>
-  <text x="675" y="777" class="note">Dashed lines show hidden geometry. Ochre marks the threads.</text>
+  <text x="24" y="80" class="heading" >Left jaw · upper and lower dovetail rails</text>
+  <text x="24" y="411" class="heading" >Right jaw · blind grooves and smooth screw passages</text>
+  <text x="24" y="747" class="note" >Schematic views · dashed lines indicate concealed geometry and ochre dashes indicate blind threads</text>
 </svg>

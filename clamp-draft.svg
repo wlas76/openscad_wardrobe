@@ -1,141 +1,108 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1160" height="554" viewBox="0 0 1160 554" role="img" aria-labelledby="title description">
-  <title id="title">Rail clamp concept in three views</title>
-  <desc id="description">Three views of two solid L-shaped jaws with a flared dovetail and a matching socket. The guide slides along the axes of both coarse screws. A local section in the right-side view shows the interlocking profile around the screws.</desc>
-  <defs>
-    <pattern id="wall" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
-      <rect width="8" height="8" fill="#e2e8eb"/>
-      <path d="M0 0V8" stroke="#bcc9ce" stroke-width="2"/>
-    </pattern>
-    <marker id="dimension-arrow" markerWidth="7" markerHeight="7" refX="6" refY="3" orient="auto-start-reverse">
-      <path d="M0 0L6 3L0 6Z" fill="#435d69"/>
-    </marker>
-    <g id="clamp-screw">
-      <path d="M43 -15Q46 -18 50 -15H53Q55 -12 58 -15H63Q67 -18 72 -14V14Q67 18 63 15H58Q55 12 53 15H50Q46 18 43 15L38 10Q35 0 38 -10Z" class="screw"/>
-      <path d="M46 -10V10M56 -9V9M65 -10V10" class="grip"/>
-      <path d="M72 -8H187M72 8H187" class="screw-channel"/>
-      <path d="M187 -8L192 -12H196L201 -8H204L209 -12H213L218 -8H221L226 -12H230L235 -8H237V8H235L230 12H226L221 8H218L213 12H209L204 8H201L196 12H192L187 8Z" class="thread internal"/>
-      <path d="M237 -8H238L243 -12H247V12H243L238 8H237Z" class="thread"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="1160" height="455" viewBox="0 0 1160 455" role="img" aria-labelledby="title description">
+  <title id="title">Rail clamp assembly</title>
+  <desc id="description">Top, front and right-side views of the nominal rail clamp, showing the rounded rod housing, paired guides, screws, and TPU inserts.</desc>
+  <style>
+    text { font-family: system-ui, sans-serif; fill: #18323c; }
+    .title { font-size: 30px; font-weight: 700; }
+    .heading { font-size: 18px; font-weight: 700; }
+    .label { font-size: 14px; }
+    .note { font-size: 13px; fill: #45606a; }
+    rect, path, circle { vector-effect: non-scaling-stroke; }
+    .background { fill: #f3f7f8; }
+    .panel { fill: #fff; stroke: #dce5e8; }
+    .wall { fill: #dce4e8; stroke: #81969f; }
+    .rail { fill: #b6c4ce; stroke: #526e7b; }
+    .cabinet { fill: #f3e7d4; stroke: #9d7d52; }
+    .left { fill: #d3caed; stroke: #675092; }
+    .right { fill: #a8ded6; stroke: #126a65; }
+    .bracket { fill: #b3d3ee; stroke: #316a97; }
+    .rod { fill: #e8eef2; stroke: #536f7c; }
+    .pad { fill: #636b72; stroke: #3a434c; }
+    .screw { fill: #f3cc89; stroke: #965e24; }
+    .bore { fill: #fff; stroke: #395c69; }
+    .line, .hidden, .thread, .axis, .leader { fill: none; stroke: #546870; }
+    .hidden { stroke-dasharray: 5 3; }
+    .thread { stroke: #965e24; stroke-dasharray: 4 2; }
+    .axis { stroke-dasharray: 9 4 2 4; }
+  </style>
+  <rect x="0" y="0" width="1160" height="455" rx="0" class="background"/>
+  <text x="24" y="43" class="title" >Rail clamp assembly</text>
+  <g transform="translate(24 64)">
+    <rect x="0" y="0" width="352" height="348" rx="12" class="panel"/>
+    <text x="18" y="30" class="heading" >Top view</text>
+    <text x="18" y="52" class="note" >Wall side at top</text>
+    <g transform="translate(166 76) scale(0.63)">
+      <rect x="-125" y="-12" width="250" height="12" rx="0" class="wall"/>
+      <rect x="-52.5" y="0" width="105" height="300" rx="0" class="rail"/>
+      <rect x="-90" y="245" width="35" height="109" rx="2" class="left"/>
+      <path d="M-55 311H42V354H-55Z" class="left"/>
+      <path d="M-55 319H36L42 321V344L36 345H-55" class="line"/>
+      <path d="M50 245H84Q86 245 86 247V352Q86 354 84 354H-40V304H50Z" class="right"/>
+      <rect x="50" y="245" width="36" height="55" rx="1" class="right"/>
+      <path d="M57.7 245V300M78.3 245V300M-40 319H63M-40 345H63M63 319V345" class="hidden"/>
+      <path d="M-55 311H42V354H-55Z" class="hidden"/>
+      <rect x="-55" y="245" width="2.5" height="50" rx="0" class="pad"/>
+      <rect x="50" y="245" width="2.5" height="50" rx="0" class="pad"/>
+      <rect x="86" y="312" width="18" height="34" rx="2" class="screw"/>
+      <rect x="58" y="230" width="20" height="15" rx="0" class="rod"/>
+      <rect x="58" y="300" width="20" height="64" rx="0" class="rod"/>
+      <path d="M68 223V372" class="axis"/>
     </g>
-    <style>
-      text { font-family: system-ui, sans-serif; fill: #18323c; }
-      .title { font-size: 30px; font-weight: 700; }
-      .heading { font-size: 19px; font-weight: 700; }
-      .label { font-size: 14px; }
-      .note { font-size: 13px; fill: #45606a; }
-      .panel { fill: #fff; stroke: #dce5e8; }
-      .wall { fill: url(#wall); stroke: #81969f; }
-      .rail { fill: #a4b7c0; stroke: #526e7b; stroke-width: 1.5; }
-      .clamp { fill: #a8ded6; stroke: #126a65; stroke-width: 2; }
-      .sliding-jaw { fill: #d3caed; stroke: #5a4887; stroke-width: 2; }
-      .guide-slot { fill: none; stroke: #5a4887; stroke-width: 1.4; stroke-dasharray: 4 3; }
-      .guide-face { fill: #bde4df; stroke: #126a65; stroke-width: 1.5; }
-      .rod { fill: #e7eef1; stroke: #536f7c; stroke-width: 1.7; }
-      .bore { fill: #fff; stroke: #126a65; stroke-width: 1.5; }
-      .screw { fill: #d39a4e; stroke: #794c1d; stroke-width: 1.4; }
-      .thread { fill: #f0c687; stroke: #794c1d; stroke-width: 1.4; }
-      .internal { fill-opacity: 0.35; stroke-dasharray: 4 2; }
-      .screw-channel { fill: none; stroke: #794c1d; stroke-width: 1.3; stroke-dasharray: 4 2; }
-      .grip { fill: none; stroke: #794c1d; stroke-width: 1.1; }
-      .hidden { fill: none; stroke: #49716f; stroke-width: 1.2; stroke-dasharray: 4 3; }
-      .axis { fill: none; stroke: #395c69; stroke-width: 1; stroke-dasharray: 9 4 2 4; }
-      .leader { fill: none; stroke: #546870; stroke-width: 1.2; }
-      .dimension { fill: none; stroke: #435d69; stroke-width: 1; }
-    </style>
-  </defs>
-  <rect width="1160" height="554" fill="#f3f7f8"/>
-  <text x="24" y="46" class="title">Rail clamp concept</text>
-
-  <g transform="translate(24 68)">
-    <rect width="352" height="422" rx="10" class="panel"/>
-    <text x="18" y="35" class="heading">Top view</text>
-    <text x="18" y="57" class="note">Looking down</text>
-
-    <rect x="44" y="112" width="264" height="24" class="wall"/>
-    <rect x="122" y="136" width="65" height="195" class="rail"/>
-    <rect x="208.5" y="253" width="13" height="135" class="rod"/>
-    <path d="M72 263H122V334H184V382H72Z" class="sliding-jaw"/>
-    <path d="M187 263H237V382H143V334H187Z" class="clamp"/>
-    <path d="M143 339H184V377H143" class="guide-slot"/>
-    <rect x="197" y="263" width="36" height="87" class="clamp"/>
-    <path d="M207.5 263V350M222.5 263V350" class="hidden"/>
-    <use href="#clamp-screw" transform="translate(0 358)"/>
-    <path d="M208.5 350H221.5V388H208.5Z" class="rod"/>
-    <path d="M215 247V351M215 354V395" class="axis"/>
-
-    <path d="M122 136V95M187 136V95M308 136H326M249 331H326" class="dimension"/>
-    <path d="M122 99H187M321 136V331" class="dimension" marker-start="url(#dimension-arrow)" marker-end="url(#dimension-arrow)"/>
-    <text x="154.5" y="90" text-anchor="middle" class="label">100 mm</text>
-    <text x="339" y="233.5" text-anchor="middle" transform="rotate(-90 339 233.5)" class="label">300 mm</text>
-
-    <text x="45" y="102" class="label">Wall</text>
-    <text x="196" y="228" class="label">Short rod overhang</text>
-    <path d="M227 233V243L221 251" class="leader"/>
-    <text x="22" y="160" class="label">Aluminum rail</text>
-    <path d="M111 156H120" class="leader"/>
-    <text x="89" y="404" class="label">Dovetail slides along the screw axes</text>
-    <path d="M155 389V384" class="leader"/>
+    <text x="18" y="139" class="label" >100 × 300 mm</text>
+    <text x="18" y="157" class="label" >Aluminum profile</text>
+    <path d="M124 145H143" class="leader"/>
+    <text x="224" y="211" class="label" >15 mm overhang</text>
+    <path d="M222 214L210 221" class="leader"/>
+    <text x="18" y="332" class="note" >109 mm clamp depth along the rod</text>
   </g>
-
-  <g transform="translate(404 68)">
-    <rect width="352" height="422" rx="10" class="panel"/>
-    <text x="18" y="35" class="heading">Front view</text>
-    <text x="18" y="57" class="note">Looking toward the wall</text>
-
-    <rect x="122" y="104" width="65" height="210" class="rail"/>
-    <path d="M72 164H184V282H72Z" class="sliding-jaw"/>
-    <path d="M143 164H202.55A18 18 0 1 1 227.45 164H237V282H143Z" class="clamp"/>
-    <path d="M143 169H184V277H143" class="guide-slot"/>
-    <use href="#clamp-screw" transform="translate(0 193)"/>
-    <use href="#clamp-screw" transform="translate(0 253)"/>
-    <path d="M237 181V205M237 241V265" class="hidden"/>
-    <circle cx="215" cy="151" r="7.5" class="bore"/>
-    <circle cx="215" cy="151" r="6.5" class="rod"/>
-    <path d="M202 151H228M215 138V164" class="axis"/>
-
-    <text x="18" y="129" class="label">Rounded</text>
-    <text x="18" y="146" class="label">grip heads</text>
-    <path d="M49 151V175" class="leader"/>
-    <text x="260" y="130" class="label">Rod Ø 20 mm</text>
-    <path d="M254 126H239L221 147" class="leader"/>
-    <text x="243" y="211" class="label">Dovetail</text>
-    <text x="243" y="228" class="label">sliding guide</text>
-    <path d="M240 217H186" class="leader"/>
-    <text x="18" y="333" class="label">Screws in guide</text>
-    <path d="M83 319V288L94 261" class="leader"/>
-    <text x="196" y="333" class="label">Through threads</text>
-    <path d="M237 319V268" class="leader"/>
-    <text x="100" y="383" class="label">Solid L-shaped jaws</text>
+  <g transform="translate(404 64)">
+    <rect x="0" y="0" width="352" height="348" rx="12" class="panel"/>
+    <text x="18" y="30" class="heading" >Front view</text>
+    <text x="18" y="52" class="note" >Looking toward the wall</text>
+    <g transform="translate(178 171) scale(1.13)">
+      <rect x="-52.5" y="-95" width="105" height="190" rx="0" class="rail"/>
+      <rect x="-90" y="-46" width="35" height="92" rx="2" class="left"/>
+      <path d="M-55 -42H42V42H-55V32H-55V-32Z" class="left"/>
+      <path d="M-55 -32H42M-55 32H42" class="line"/>
+      <path d="M42 -30.45H-85V-5.550000000000001H42" class="thread"/>
+      <path d="M42 5.550000000000001H-85V30.45H42" class="thread"/>
+      <rect x="50" y="-46" width="36" height="92" rx="2" class="right"/>
+      <path d="M-40 -46H52V46H-40V32.45H63V-32.45H-40Z" class="right"/>
+      <path d="M-40 -42.45H63V-32.45M-40 42.45H63V32.45" class="hidden"/>
+      <path d="M50 -44V-59a18 18 0 0 1 36 0V-44Z" class="right"/>
+      <circle cx="68" cy="-59" r="10.3" class="bore"/>
+      <path d="M63 -30.8H86M63 -5.199999999999999H86" class="hidden"/>
+      <path d="M63 5.199999999999999H86M63 30.8H86" class="hidden"/>
+      <path d="M-40 -32H42V32H-40" class="hidden"/>
+      <rect x="-55" y="-35.05" width="2.5" height="70.1" rx="0" class="pad"/>
+      <rect x="50" y="-35.05" width="2.5" height="70.1" rx="0" class="pad"/>
+      <circle cx="68" cy="-59" r="10" class="rod"/>
+      <rect x="86" y="-35" width="18" height="34" rx="2" class="screw"/>
+      <rect x="86" y="1" width="18" height="34" rx="2" class="screw"/>
+    </g>
+    <text x="258" y="82" class="label" >Ø20 mm rod</text>
+    <path d="M273 85L258 96" class="leader"/>
+    <text x="18" y="318" class="label" >Two stacked coarse screws</text>
+    <text x="18" y="336" class="note" >36 mm center spacing</text>
   </g>
-
-  <g transform="translate(784 68)">
-    <rect width="352" height="422" rx="10" class="panel"/>
-    <text x="18" y="35" class="heading">Right-side view</text>
-    <text x="18" y="57" class="note">Looking across the rod toward the rail</text>
-
-    <rect x="72" y="76" width="24" height="238" class="wall"/>
-    <rect x="96" y="104" width="195" height="210" class="rail"/>
-    <rect x="213" y="144.5" width="135" height="13" class="rod"/>
-    <rect x="223" y="164" width="119" height="118" class="clamp"/>
-    <rect x="294" y="164" width="48" height="118" class="guide-face"/>
-    <rect x="223" y="133" width="87" height="31" class="clamp"/>
-    <path d="M223 143.5H310M223 158.5H310M291 133V282" class="hidden"/>
-    <path d="M294 185H303L335 167V279L303 261H294Z" class="sliding-jaw"/>
-    <circle cx="318" cy="193" r="12" class="thread"/>
-    <circle cx="318" cy="253" r="12" class="thread"/>
-    <circle cx="318" cy="193" r="8" class="screw"/>
-    <circle cx="318" cy="253" r="8" class="screw"/>
-    <path d="M207 151H349" class="axis"/>
-
-    <text x="25" y="148" class="label">Wall</text>
-    <path d="M57 144H70" class="leader"/>
-    <text x="142" y="285" class="label">Aluminum rail</text>
-    <text x="101" y="92" class="label">Short rod overhang</text>
-    <path d="M215 97V141" class="leader"/>
-    <text x="88" y="344" class="label">Local section through guide</text>
-    <text x="88" y="365" class="note">Flared tongue in matching socket</text>
-    <path d="M278 339H329V278" class="leader"/>
+  <g transform="translate(784 64)">
+    <rect x="0" y="0" width="352" height="348" rx="12" class="panel"/>
+    <text x="18" y="30" class="heading" >Right-side view</text>
+    <text x="18" y="52" class="note" >Looking across the rod toward the rail</text>
+    <g transform="translate(35 178) scale(0.76)">
+      <rect x="-15" y="-95" width="15" height="190" rx="0" class="wall"/>
+      <rect x="0" y="-95" width="300" height="190" rx="0" class="rail"/>
+      <rect x="230" y="-69" width="140" height="20" rx="0" class="rod"/>
+      <rect x="245" y="-46" width="109" height="92" rx="2" class="right"/>
+      <rect x="245" y="-77" width="55" height="33" rx="1" class="right"/>
+      <path d="M245 -69.3H300M245 -48.7H300" class="hidden"/>
+      <circle cx="329" cy="-18" r="17" class="screw"/>
+      <circle cx="329" cy="18" r="17" class="screw"/>
+      <path d="M225 -59H375" class="axis"/>
+    </g>
+    <text x="18" y="287" class="label" >Two hand-grip heads</text>
+    <path d="M165 282H284V204" class="leader"/>
+    <text x="18" y="332" class="note" >Paired dovetails slide along the screw axes</text>
   </g>
-
-  <text x="24" y="525" class="note">Rail and rod shown in proportion. Clamp geometry is schematic.</text>
-  <text x="801" y="525" class="note">Dashed lines show hidden edges and rod axes.</text>
+  <text x="24" y="440" class="note" >Nominal 100 mm jaw opening · dashed lines indicate hidden edges or axes</text>
 </svg>

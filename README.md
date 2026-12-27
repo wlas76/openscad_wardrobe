@@ -9,7 +9,7 @@ The project supports a horizontal wardrobe rod between a wall-mounted aluminum p
 - **Cabinet end.** The cabinet runs perpendicular to the wall and sits under the free end of the rod. The L-bracket sits flush at the wall-facing upper cabinet edge. Its vertical leg bears against that end face. The horizontal leg sits flush with the cabinet top and carries the guide eye. The rod rests in the eye. The bracket is centered under the rod and eye, with equal margins on both sides.
 - **Open cabinet dimensions.** The cabinet height, wall-to-cabinet spacing, panel thickness, usable mounting area, bracket dimensions and rod length still need measurement or confirmation. The original cabinet size entry of 1.60 cm is unresolved.
 
-The original layout sketch records the cabinet arrangement. The current OpenSCAD assembly shows the shorter wall-facing rod end and the updated clamp. [Layout sketch](layout.svg)
+The layout drawing shows both rod supports in the nominal OpenSCAD assembly, with reference geometry for the profile, rod and cabinet. [Installation layout](layout.svg)
 
 ## Clamp design
 
@@ -29,20 +29,27 @@ The coarse hand-screw concept was informed by the local C-clamp reference `priva
 
 | File | Purpose |
 | --- | --- |
-| [assembly.scad](assembly.scad) | Current adjustable clamp assembly with both jaws, two TPU inserts, two screws and optional rail and rod references. |
+| [assembly.scad](assembly.scad) | Both rod supports in their installed positions, with optional profile, rod and cabinet references. |
+| [cabinet_corner_holder.scad](cabinet_corner_holder.scad) | Draft L-bracket for adhesive mounting at the cabinet corner, with a centered arched housing. |
 | [left_jaw.scad](left_jaw.scad) | Purple sliding jaw with two rails and two blind threaded bores. |
 | [right_jaw.scad](right_jaw.scad) | Green fixed jaw with two blind guide grooves, two smooth screw bores and the rod housing. |
 | [clamp_screw.scad](clamp_screw.scad) | Standalone coarse-thread hand screw. Use two in the assembly. |
 | [grip_insert.scad](grip_insert.scad) | Standalone TPU grip insert in print orientation. Print the same part twice. |
-| [clamp_geometry.scad](clamp_geometry.scad) | Shared dimensions, guide profiles, thread geometry and travel limits. |
+| [clamp_geometry.scad](clamp_geometry.scad) | Shared rod housing and bore, clamp dimensions, guide profiles, thread geometry and travel limits. |
 
-The [clamp concept](clamp-draft.svg), [separate jaw sketches](clamp-jaws-draft.svg), [one-piece clamp](rail_clamp.scad) and [corner guide](corner_guide.scad) document earlier iterations. The cabinet bracket shown in the layout still needs a current OpenSCAD model.
+The [clamp assembly drawing](clamp-draft.svg) and [separate jaw drawings](clamp-jaws-draft.svg) show the current clamp geometry. The [one-piece clamp](rail_clamp.scad) and [corner guide](corner_guide.scad) document earlier iterations.
+
+### Cabinet corner holder draft
+
+The 54 mm-wide bracket has flat contact faces for adhesive strips on the cabinet top and the wall-facing end. The top leg reaches 30.8 mm onto the cabinet and the front leg drops 40 mm below the top. Both legs are 8 mm thick. The assembly models the bracket flush against the cabinet surfaces.
+
+The 36 mm-wide, 23.8 mm-long housing uses the clamp jaw's arched shape and Ø20.6 mm round through-bore. The assembly centers both bores on the same axis. Set `cabinet_edge_gap` to the distance from the room-facing end of the clamp's rod housing to the cabinet edge. The draft uses 160 mm and places the rod axis 23 mm above the cabinet top. Adjust `cabinet_rod_height` and `rod_room_end_overhang` to match the installation. At the draft settings the rod extends 34.2 mm past the cabinet holder. For a clamp-only view, set `show_cabinet_holder = false`.
 
 ### Assembly settings and prototype dimensions
 
 Set `profile_thickness` in [clamp_geometry.scad](clamp_geometry.scad) to the nominal profile thickness across the clamping faces. The guide length, blind thread depth, screw length and travel limits follow this value. The wall-normal depth is set separately by `rail_depth`.
 
-Set `jaw_gap` in [assembly.scad](assembly.scad) to the clear distance between the TPU contact faces. It defaults to the nominal thickness and has a range of ±5%, or 95–105 mm at the 100 mm default. The right jaw and both screw heads stay seated while the left jaw moves. The reference profile matches the selected opening. The `pad_compression` setting represents geometric compression of each insert in the assembly and defaults to 0.5 mm. Use `show_grip_inserts = false` to inspect the empty slots. The remaining preview toggles control the profile, rod and screws.
+Set `jaw_gap` in [assembly.scad](assembly.scad) to the clear distance between the TPU contact faces. It defaults to the nominal thickness and has a range of ±5%, or 95–105 mm at the 100 mm default. The right jaw and both screw heads stay seated while the left jaw moves. The reference profile matches the selected opening. The `pad_compression` setting represents geometric compression of each insert in the assembly and defaults to 0.5 mm. Use `show_grip_inserts = false` to inspect the empty slots. The remaining preview toggles control the reference geometry and clamp screws.
 
 Use **F5 (Preview)** when moving or resizing the assembly. It shows the screws and blind bores as smooth cylinders with the same outer diameters and lengths. Set `show_preview_threads = true` to inspect the actual threads in F5 or include them in a CSG export. **F6 (Render)** and mesh exports use the full thread geometry. The standalone jaw and screw files also show the full threads by default.
 
